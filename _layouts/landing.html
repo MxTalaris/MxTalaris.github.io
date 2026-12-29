@@ -1,101 +1,215 @@
 <!DOCTYPE html>
-{% include topcomment.html %}
 <html lang="{{ site.lang }}">
 
   {% include head.html %}
 
-  <body class="landing">
+  <body class="landing" id="top">
+    <a class="skip" href="#work">Skip to the work</a>
+    {% include grid/sprite.svg %}
 
-    <!-- Page Wrapper -->
-    <div id="page-wrapper">
-
-      {% include header.html %}
-
-        <!-- Banner -->
-          <section id="banner">
-            <div class="inner">
-                <img class="round-image" src="{{ site.baseurl }}/images/me.png"
-                alt="My profile picture" /><br/><br/>
-              <h1>{{ site.title }}</h1>
-              <p>{{ site.description }}</p>
-              <!--
-              <ul class="actions">
-                <li><a href="#" class="button special">Activate</a></li>
-              </ul>
-              -->
-            </div>{%
-            if site.greeting %}
-            <a href="#greeting" class="more scrolly">Get to know me better</a>{%
-            else %}
-            <a href="#landing_pages" class="more scrolly">Get to know me better</a>{%
-            endif %}
-          </section>
-          {%
-          if site.greeting %}
-        <!-- One -->
-          <section id="greeting" class="wrapper style1 special">
-            <div class="inner">
-              <header class="major">
-                <h2>{% if site.greeting.title %}{{ site.greeting.title }}{% else %}{{ site.title }}{% endif %}</h2>
-                <p>{% if site.greeting.text %}{{ site.greeting.text | markdownify }}{% else %}{{ site.description | markdownify }}{% endif %}</p>
-              </header>
-              <ul class="icons major">
-                <li><a target="_blank" href="{{ site.social.linkedin-square }}" class="icon fa-linkedin-square major style1"><span class="label">LinkedIn</span></a></li>
-                <li><a target="_blank" href="{{site.social.email }}" class="icon fa-envelope major style3"><span class="label">E-mail</span></a></li>
-                <li><a target="_blank" href="{{ site.social.file-text }}" class="icon fa-file-text major style2"><span class="label">CV</span></a></li>
-              </ul>
-            </div>
-          </section>{%
-          endif %}
-
-        <!-- Two -->
-          <section id="landing_pages" class="wrapper alt style2">{%
-            for highlight in site.highlights %}
-            <section class="spotlight">
-              <div class="image">
-                <img src="{{ site.baseurl }}/images/{{ highlight[0] }}.jpg"
-                     alt="{{ highlight.title }}" />
-              </div>
-              <div class="content-wrap">
-              
-              <div class="content">
-                <h2>{{ highlight[1].title }}</h2>
-                <p>{{ highlight[1].description }}</p>
-              </div>
-              </div>
-            </section>{%
-            endfor %}
-          </section>
-
-        <!-- Three -->
-          <section id="landing_features" class="wrapper style3 special">
-            <div class="inner">
-              <header class="major">
-                <h2>Don't trust me, ask them!</h2>
-                <!-- <p>Blog posts with decent content</p> -->
-              </header>
-              <ul class="features">{%
-                  for testimonial in site.testimonials %}
-                <li class=""><!-- featured:{{ i }} -->
-                  <div class="container">
-                      <img class="round-image smaller" src="{{ site.baseurl }}/images/{{testimonial[0]}}.jpeg"
-                      alt="My profile picture" /><br/><br/>
-                    <h3>{{ testimonial[1].name }}</h3>
-                    <h4>{{ testimonial[1].position }}</h4>
-                    <p><em>{{ testimonial[1].feedback }}</em></p>
-                  </div>
-                </li>{%
-                endfor %}
-              </ul>
-            </div>
-          </section>
-
-      {% include footer.html %}
-
-      {% include scripts.html %}
-
+    <!-- Field switch that follows the reader once the one in the header is out of view -->
+    <div class="switch-bar needs-js" id="switch-bar">
+      <a class="bar-mark" href="#top" aria-label="Back to the top"><svg class="icon" viewBox="-86.6 -100 173.2 200" aria-hidden="true"><use href="#mark" x="-86.6" y="-100" width="173.2" height="200"/></svg></a>
+      {% include grid/chips.html %}
     </div>
 
+    <header class="sky hero">
+      <div class="nav-row"><nav class="inner" aria-label="Main">
+        <a class="brand" href="{{ site.baseurl }}/"><svg class="icon" viewBox="-86.6 -100 173.2 200" aria-hidden="true"><use href="#mark" x="-86.6" y="-100" width="173.2" height="200"/></svg><span>{{ site.title }}</span></a>
+        <ul class="links">
+          <li><a class="lnk" href="#work">Work</a></li>
+          <li><a class="lnk" href="#fields">Fields</a></li>
+          <li><a class="lnk" href="#about">About</a></li>
+          <li><a class="lnk" href="#path">Path</a></li>
+          <li><a class="lnk" href="#contact">Contact</a></li>
+        </ul>
+      </nav></div>
+      <div class="hero-body">
+        <div class="hero-art">{% include grid/hero.svg %}</div>
+        <div class="inner">
+          <div class="hero-text">
+            <!-- One opening per field, stacked in the same spot so nothing below moves when it changes -->
+            <div class="voices">
+              <div class="voice" data-voice=""><h1 class="h1">{{ site.landing.headline }}</h1><p class="lead">{{ site.landing.lead }}</p></div>{% for field in site.data.fields %}
+              <div class="voice off" data-voice="{{ field.key }}"><div class="h1" role="heading" aria-level="1">{{ field.headline }}</div><p class="lead">{{ field.lead }}</p></div>{% endfor %}
+            </div>
+            <a class="btn" href="#work">See the work</a>
+          </div>
+          <div class="hero-switch needs-js" id="hero-switch">
+            <h2 class="h5">Or select the topic that interests you most</h2>
+            {% include grid/chips.html %}
+            <a class="lnk result" id="result" href="#work">See all {{ site.data.work | size }} pieces</a>
+          </div>
+        </div>
+      </div>
+      <div class="join hero-join"><svg viewBox="0 0 1440 228" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#join" width="1440" height="228"/></svg></div>
+    </header>
+
+    <main>
+      <section id="work" class="cloud">
+        <div class="inner">
+          <div class="section-head">
+            <h2 class="h2">Work</h2>
+            <p id="status" aria-live="polite">Everything, from every field. Green is live now, blue is finished.</p>
+          </div>
+          <div class="work short" id="work-grid">{%
+            for item in site.data.work %}{%
+              if forloop.first %}
+            <div class="card feature" data-fields="{{ item.fields | join: ' ' }}">
+              <div class="feature-text">
+                <p class="label">{{ item.date }}</p>
+                <div>
+                  <h3 class="h3">{{ item.title }}</h3>
+                  <p class="feature-lead">{{ item.text }}</p>
+                </div>
+                {% include grid/tags.html fields=item.fields %}
+              </div>
+              <div class="cover"><img src="{{ "/images/work/" | append: item.cover | prepend: site.baseurl }}" alt="" /></div>
+            </div>{%
+              else %}
+            {% include grid/card.html item=item %}{%
+              endif %}{%
+            endfor %}
+          </div>
+          <button type="button" class="btn on-cloud more needs-js" id="more">Show all {{ site.data.work | size }}</button>
+        </div>
+      </section>
+
+      {% include grid/join.html from="cloud" to="leaf" %}
+
+      <section id="fields" class="leaf">
+        <div class="inner">
+          <h2 class="h2">Fields</h2>
+          <div class="fields">
+            <svg class="flower" viewBox="-290 -290 580 580" aria-hidden="true">{% for field in site.data.fields %}
+              <g data-cell="{{ field.key }}"><use href="#icon-{{ field.key }}" transform="translate({{ field.x }} {{ field.y }})" x="-86.6" y="-100" width="173.2" height="200"/></g>{% endfor %}
+            </svg>
+            <div class="field-list">{% for field in site.data.fields %}
+              <div class="field" data-fields="{{ field.key }}">
+                {% include grid/icon.html name=field.key %}
+                <div>
+                  <h3>{{ field.name }}</h3>
+                  <p class="strong">{{ field.about }}</p>
+                  <p>{{ field.text }}</p>
+                  <button type="button" class="lnk only needs-js" data-pick="{{ field.key }}">Show only {{ field.name }}</button>
+                </div>
+              </div>{% endfor %}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {% include grid/join.html from="leaf" to="deep" %}
+
+      <section id="about" class="deep">
+        <div class="inner">
+          <div class="about">
+            <div class="about-text">
+              <h2 class="h1">{{ site.landing.belief }}</h2>
+              <p class="lead">{{ site.landing.about }}</p>
+              <p>{{ site.landing.facts }}</p>
+            </div>
+            <p class="h3">{{ site.landing.compass }}</p>
+          </div>
+
+          <ul class="principles">{% for item in site.data.principles %}
+            <li>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.text }}</p>
+            </li>{% endfor %}
+          </ul>
+
+          <ul class="numbers" data-group>{% for field in site.data.fields %}{% if field.number %}
+            <li data-fields="{{ field.key }}"><strong>{{ field.number }}</strong><span>{{ field.number_label }}</span></li>{% endif %}{% endfor %}
+          </ul>
+
+          <div class="studies" data-group>
+            <h3 class="h4">Studies and certificates</h3>
+            <ul>{% for item in site.data.studies %}
+              <li data-fields="{{ item.fields | join: ' ' }}"><h4>{{ item.title }}</h4><p>{{ item.place }}</p></li>{% endfor %}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {% include grid/join.html from="deep" to="cloud" %}
+
+      <section id="path" class="cloud">
+        <div class="inner">
+          <div class="section-head">
+            <h2 class="h2">Path</h2>
+            <p>The green line is me. Each blue line is a role that branched off, often several at once.</p>
+          </div>
+          <div class="map" tabindex="0" role="region" aria-label="Map of roles from 2014 to now">
+            <svg viewBox="0 0 1152 420" role="img" aria-label="Seven roles branch off one line and often overlap. The list below has every detail.">{%
+              for role in site.data.path %}{% if role.map %}
+              <g class="branch{% if role.live %} live{% endif %}" data-map="{{ role.fields | join: ' ' }}"><path d="{{ role.map.line }}"/><text x="{{ role.map.x }}" y="{{ role.map.y }}">{{ role.map.name }}<tspan x="{{ role.map.x }}" dy="19">{{ role.map.role }}</tspan></text></g>{% endif %}{% endfor %}
+              <path class="trunk" d="M40 230H1126"/>{%
+              for role in site.data.path %}{% if role.map %}
+              <circle cx="{{ role.map.node }}" cy="230" r="7"/>{% endif %}{% endfor %}
+              <path class="now" d="M1126 171L1139 178.5L1139 193.5L1126 201L1113 193.5L1113 178.5Z"/>
+              <path class="ticks" d="M40 382V390M119 382V390M198 382V390M277 382V390M356 382V390M435 382V390M514 382V390M593 382V390M672 382V390M751 382V390M830 382V390M909 382V390M988 382V390M1067 382V390"/>
+              <g class="years"><text x="40" y="410">2014</text><text x="198" y="410">2016</text><text x="356" y="410">2018</text><text x="514" y="410">2020</text><text x="672" y="410">2022</text><text x="830" y="410">2024</text><text x="988" y="410">2026</text></g>
+            </svg>
+          </div>
+          <div class="roles">{% for role in site.data.path %}{% assign main_field = role.fields | first %}
+            <div class="role{% if role.live %} live{% endif %}" data-fields="{{ role.fields | join: ' ' }}">
+              {% include grid/icon.html name=main_field %}
+              <div>
+                <div><h3>{{ role.title }}</h3><p class="strong">{{ role.place }}<br />{{ role.date }}</p></div>
+                <p>{{ role.text }}</p>
+              </div>
+            </div>{% endfor %}
+            <p class="empty" hidden>No job title for this one yet. It lives in the studies and the books above.</p>
+          </div>
+
+          <div class="quotes" data-group>
+            <h3 class="h3">Don’t trust me, ask them!</h3>
+            <div>{% for person in site.testimonials %}
+              <figure data-fields="{{ person[1].fields | join: ' ' }}">
+                <blockquote>{{ person[1].feedback }}</blockquote>
+                <figcaption><img src="{{ site.baseurl }}/images/{{ person[0] }}.jpeg" alt="" loading="lazy" /><span><strong>{{ person[1].name }}</strong><br />{{ person[1].position }}</span></figcaption>
+              </figure>{% endfor %}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {% include grid/join.html from="cloud" to="sky" %}
+    </main>
+
+    <footer id="contact" class="sky">
+      <div class="inner">
+        <h2 class="h2">Let’s grow something</h2>
+        <p class="lead">A game, an exhibition, a book, a system that needs people to care about it.</p>
+        <a class="btn" href="{{ site.social.email }}" target="_blank" rel="noopener">Write to me</a>
+        <ul class="links">
+          <li><a class="lnk" href="{{ site.social.linkedin-square }}" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="lnk" href="{{ site.social.behance }}" target="_blank" rel="noopener">Behance</a></li>
+          <li><a class="lnk" href="{{ site.social.github }}" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="lnk" href="{{ site.landing.portfolio }}" target="_blank" rel="noopener">Cultural portfolio (PDF)</a></li>
+          <li><button type="button" class="lnk needs-js" id="cv-open" aria-haspopup="dialog">CV</button></li>
+        </ul>
+        <p class="license">The code of this page is free to use under the <a href="{{ site.landing.license }}" target="_blank" rel="noopener">MIT License</a></p>
+      </div>
+      <img class="roots" src="{{ "/images/grid/roots.svg" | prepend: site.baseurl }}" alt="" loading="lazy" />
+    </footer>
+
+    <dialog class="cv" id="cv" aria-labelledby="cv-title">
+      <div class="cv-body">
+        <div class="cv-head">
+          <h2 class="h4" id="cv-title">CV</h2>
+          <button type="button" class="cv-close" id="cv-close" aria-label="Close"><svg viewBox="-86.6 -100 173.2 200" aria-hidden="true"><path d="M0 -100L86.6 -50V50L0 100L-86.6 50V-50Z"/><path class="x" d="M-28 -28L28 28M28 -28L-28 28"/></svg></button>
+        </div>
+        <p class="lead">{{ site.landing.cv_intro }}</p>
+        <ul>{% for cv in site.data.cvs %}
+          <li><a class="btn on-cloud" href="{{ cv.url }}" target="_blank" rel="noopener">{{ cv.name }}</a></li>{% endfor %}
+        </ul>
+        <div class="cv-note">{{ site.landing.cv_note | markdownify }}</div>
+      </div>
+    </dialog>
+
+    <script src="{{ '/js/living-grid.js' | prepend: site.baseurl }}"></script>
   </body>
 
 </html>

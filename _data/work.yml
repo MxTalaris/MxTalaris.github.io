@@ -1,0 +1,147 @@
+# Work, in the order it appears. The first item is the feature.
+#
+# fields   keys from fields.yml, most important first
+# cover    file in /images/work/ (a photo, or one of the drawn cover-*.svg)
+# fit      "book" shows a whole book cover instead of filling the frame
+# ground   sky, leaf or deep: the color behind the cover
+# wide     true takes two columns on larger screens
+# live     true turns the date green. Green means live now.
+# url      optional; without it the card is not a link
+
+- title: Play for public health
+  date: Live now, since September 2026
+  live: true
+  text: Games, simulations and gamified training for Brazil’s Unified Health System (SUS), as Gamification Supervisor in its technology and innovation program, PROTICSUS.
+  fields: [play, research, learning]
+  cover: cover-feature.svg
+
+- title: Latin America’s first Christmas museum
+  date: 2025 to 2026
+  text: Co-founded with Coletivo ELFO in Natal. I led operations and artistic direction, down to the interactive totems and card games.
+  fields: [culture, production, play, writing]
+  wide: true
+  cover: museum.jpg
+  alt: "A museum room set as a living room at Christmas: a decorated tree, a stone fireplace with stockings and a red armchair"
+
+- title: EDUCA, AI
+  date: With IBM and the Catavento Museum
+  text: "A kit that teaches children and teenagers how AI works: two card games, a storybook with many endings and a web game."
+  fields: [learning, play, culture, writing]
+  wide: true
+  cover: educa.jpg
+  alt: The EDUCA, AI box, with lines leading to its two card games and its storybook
+  url: https://www.behance.net/gallery/246001277/EDUCA-AI-Activity-Kit
+
+- title: New Eden Project
+  date: "2018"
+  text: A crowdfunded card game about designing the city of the future. Shape, color and icons work together so more people can play.
+  fields: [play, production]
+  cover: new-eden.jpg
+  alt: The New Eden Project box, a futuristic city full of trees, beside its cards
+  url: https://www.behance.net/gallery/245569503/New-Eden-Project
+
+- title: Potato Cat
+  date: 2015 to 2020
+  text: Ten tabletop games from a studio I co-founded, four of them crowdfunded. Café Express won a Game of the Year award.
+  fields: [play, production]
+  wide: true
+  cover: potato-cat.jpg
+  alt: Boxes and cards from Potato Cat games, with Café Express and Sereias in front
+  url: https://www.behance.net/gallery/245621497/Other-Tabletop-Games
+
+- title: Summa Vitae
+  date: Live, 2026
+  live: true
+  text: A curriculum manager for people with more than one profession. It wrote my own CV.
+  fields: [production, writing]
+  cover: cover-summa.svg
+  ground: leaf
+  url: https://mxtalaris.github.io/summa-vitae/
+
+- title: IBM interactive AI
+  date: 2016 to 2025
+  text: Metrics adoption across 10+ immersive activations rose from 3% to 100%. Setup fell from over a month to 3 days.
+  fields: [production, research]
+  cover: ibm-activation.jpg
+  alt: An IBM event hall with large screens under a vaulted ceiling
+
+- title: "VOID: an essay on existence"
+  date: Book
+  text: Speculative science fiction that meets existential crisis by inventing whole universes.
+  fields: [writing, psyche]
+  cover: book-void.jpg
+  fit: book
+  ground: sky
+  alt: "Cover of VOID: a ball of blue yarn floating in space"
+
+- title: Hello, My Name Is Poly
+  date: Book
+  text: Olá, Eu Me Chamo Poly is a philosophical first step into relational ethics and non-monogamy.
+  fields: [writing, psyche]
+  cover: book-poly.jpg
+  fit: book
+  ground: deep
+  alt: "Cover of Olá, Eu Me Chamo Poly: a pink crowd under a sky of hearts"
+
+- title: An escape room for 130 people
+  date: At IBM
+  text: Six challenges, one for each marketing team, and ninety minutes on the clock. One puzzle needed 3D glasses.
+  fields: [play, production]
+  cover: cover-play.svg
+  ground: deep
+  url: https://www.linkedin.com/pulse/making-escape-room-130-people-kevin-talarico-uykjf
+
+- title: Four shared books
+  date: Anthologies
+  text: "Short fiction in Sabbath, Bloody Sabbath; Inside of Us; Phantasia; and Café Express: Stories of the Wild West."
+  fields: [writing]
+  wide: true
+  cover: anthologies.jpg
+  alt: Covers of the four anthologies side by side
+
+- title: Web games that teach
+  date: At IBM
+  text: Captain Cloud, The Developers’ Journey, and a diversity timeline with hidden narration for people who use screen readers.
+  fields: [play, learning]
+  cover: cover-play.svg
+  ground: sky
+  url: https://www.behance.net/gallery/245719047/Web-Based-Games
+
+- title: A museum instead of slides
+  date: At IBM
+  text: Teams hung their real projects in a 3D gallery and walked everyone through it, so the all-hands stopped being a slideshow.
+  fields: [culture, production]
+  cover: ibm-gallery.jpg
+  alt: A dark virtual gallery with a framed picture of a green, futuristic city
+  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+
+- title: Funding culture
+  date: 2022 to 2025
+  text: Evaluating 50+ proposals a semester for Espírito Santo, and presiding over the board.
+  fields: [culture, research]
+  cover: cover-funding.svg
+  ground: sky
+
+- title: Boss battles, not exams
+  date: Teaching
+  text: I turned the final exam into a fight with a boss. A student’s grade was the HP they had left at the end.
+  fields: [learning, play]
+  cover: cover-learning.svg
+  ground: sky
+  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+
+- title: Mesclaverso
+  date: "2024"
+  text: I mentored university students who built a digital twin of their common space in Unreal Engine. It won one of the university’s awards.
+  fields: [learning, production]
+  cover: cover-production.svg
+  ground: sky
+  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+
+- title: Design your own career
+  date: At IBM
+  text: Self-assessment exercises that help people understand where they are and where to put their effort next.
+  fields: [psyche, learning, research]
+  cover: cover-psyche.svg
+  ground: deep
+  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies

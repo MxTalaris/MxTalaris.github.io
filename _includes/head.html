@@ -7,9 +7,21 @@
   <link rel="shortcut icon" href="{{ "/images/favicon.ico" | prepend: site.baseurl }}" type="image/x-icon" />
   <link rel="icon" href="{{ "/images/favicon.ico" | prepend: site.baseurl }}" type="image/x-icon" />
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}" />
+  {% if page.layout == 'landing' %}<link rel="icon" href="{{ "/images/grid/mark.svg" | prepend: site.baseurl }}" type="image/svg+xml" />
+  <meta name="theme-color" content="#0B57F0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{ site.title | escape }}" />
+  <meta property="og:description" content="{{ site.description | escape }}" />
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/" />
+  <meta property="og:image" content="{{ "/images/kevin-talarico.jpg" | prepend: site.baseurl | prepend: site.url }}" />
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=Geologica:wght@300..800&amp;display=swap" />
+  <link rel="stylesheet" href="{{ "/css/living-grid.css" | prepend: site.baseurl }}" />{% else %}
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}" />
   <!--[if lte IE 8]><link rel="stylesheet" href="{{ "/css/ie8.css" | prepend: site.baseurl }}" /><![endif]-->
-  <!--[if lte IE 9]><link rel="stylesheet" href="{{ "/css/ie9.css" | prepend: site.baseurl }}" /><![endif]-->{%
+  <!--[if lte IE 9]><link rel="stylesheet" href="{{ "/css/ie9.css" | prepend: site.baseurl }}" /><![endif]-->{% endif %}{%
   if page.background-image %}{%
     assign first_char = page.background-image | slice: 0 %}{%
     if first_char == '/' %}{%

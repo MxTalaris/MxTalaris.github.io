@@ -1,0 +1,3 @@
+<ul class="tags">{% for key in include.fields %}{% assign field = site.data.fields | where: "key", key | first %}
+  <li>{% include grid/icon.html name=key %}{{ field.name }}</li>{% endfor %}
+</ul>

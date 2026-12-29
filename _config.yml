@@ -12,37 +12,40 @@
 
 # Site settings
 title: Kevin Talarico
-description: Hi, I'm Kevin! Game designer, gamification specialist, web developer, teacher and, eventually, enthusiastic writer
+description: Multi-disciplinary creative and people leader in Brazil. I lead meaning and creativity into brand new experiences.
 owner:
   name: Kevin Talarico # or company name
-  url: "http://mrtalaris.github.io" # your URL
+  url: "https://mxtalaris.github.io" # your URL
 first_published: 2019 # if migrating another site, the year of your first publish
                       # Must be a 4-digit integer year (math is used on it)
-url: "http://mrtalaris.github.io" # the base hostname & protocol for this site
+url: "https://mxtalaris.github.io" # the base hostname & protocol for this site
 baseurl: "" # the subpath of your site, e.g. /blog
             # Note you'll have to move your robots.txt to the root if you want it used.
             # And list multiple sitemaps if there are other subdirectories you want indexed
             # besides this blog.
 lang: en-us # used in HTML lang attributes
 
-# on landing page
-# - set the greeting only if you want to display the first green section
-greeting:
-  title: Pleasured to meet you  
-  text: I'm constantly working in creating new ideas for immersive and meaningful experiences, be them analogical or digital. I would love to talk a bit more about topics like gamification, innovation, entrepreneurship and many others, so feel free to reach me out via one of the mediums below and download my CV to learn even more about my projects.
-# - displayed at the bottom
-closing-head: _Your closing_
-closing-para: _Your detailed closing_
+# on landing page (the lists it shows live in _data: work, fields, path, studies, principles, cvs)
+landing:
+  headline: I lead meaning and creativity into brand new experiences
+  lead: Multi-disciplinary creative and people leader in Brazil.
+  belief: We should be growing a future together
+  about: "I have worn many hats: nearly nine years of corporate production, four crowdfunded games, activity kits that teach AI to children, two books of my own. What holds them together is mixing disciplines until something new appears."
+  compass: I want the solarpunk future, and I want it sooner. So I push technology forward in the direction of care, play and living things.
+  facts: They/them. Portuguese and English at C2, French and Spanish at B1.
+  cv_intro: If only that was this easy. Having multiple technical and artistic backgrounds makes it really hard to create a "one size fits all" curriculum. So feel free to select whichever suits better what you're looking for
+  cv_note: All CVs are ATS optimized, made with Summa Vitae, a CV manager developed by yours truly. You can always ask for a _human first_ copy of the files by [e-mailing me](mailto:kevintalarico@hotmail.com){:target="_blank" rel="noopener"}
+  license: https://github.com/MxTalaris/MxTalaris.github.io/blob/master/LICENSE
+  portfolio: https://drive.google.com/file/d/18UmxdJezk1iKqHTmSjzEb9MUbc-H2ZWH/view?usp=sharing
 
 # on all pages (and the first three you list display with greeting, if included)
 social:
   # twitter: https://twitter.com/_username_
-  # github: https://github.com/_username_
+  github: https://github.com/mxtalaris
+  behance: https://www.behance.net/kevin-talarico
   linkedin-square: https://linkedin.com/in/kevin-talarico
-  facebook-official: https://facebook.com/talarisvalentine
   # google-plus-square: https://plus.google.com/u/0/+_username_
   email: mailto:kevintalarico@hotmail.com
-  file-text: https://drive.google.com/file/d/16H_hPoXYNH6Fi9LqLq3UuD-MGDaKcmOU/view?usp=sharing
   #flickr:
   #instagram:
   #youtube-square:
@@ -77,27 +80,17 @@ social:
   #tripadvisor:
   #amazon:
 
-# - Highlights
-highlights:
-  gamification:
-    title: I make games work for business results
-    description: I'm currently leading the gamification capability inside IBM Brazil, using game design theory and concepts to help building immersive experiences – always having in mind KPIs that actually attend business results. Our projects are developed using agile methodologies, with the support of many other in-house capabilities, like content writting, UX, visual design and application development.
-  game-design:
-    title: I create innovative tabletop games
-    description: I'm one of the two co-founders and game designers of Potato Cat Games, a Brazilian tabletop development group who has successfully crowdfunded 4 games and released 6 other micro-games. All of them are completely developed and produced in Brazil, as an attempt to stimulate the national market and incentivize indie developers to do the same.
-  teacher:
-    title: I help people to create games and experiences
-    description: I'm often giving classes, workshops and talks regarding gamification and game design, in many different formats and timeboxes. Using interactivity, I believe the best way of helping people understanding topics is by harmonically switching between theory and practice, using games and gamification themselves as part of the experiences.
-
-# - important peers who gave interesting feedback
+# - important peers who gave interesting feedback (fields: keys from _data/fields.yml)
 testimonials:
   mia-vanstraelen:
     name: Mia Vanstraelen
     position: Director of HR in IBM Brussels
+    fields: [play, production]
     feedback: Kevin, it was such a pleasure to find you and the team in Marketing Brazil to develop and execute our project. I truly enjoyed your partnership, your knowledge in gaming and your drive to achieve, particularly in difficult parts of the project
   steve:
     name: Estevão Campos
     position: Global Innovation Leader in IBM's iDEA Lab
+    fields: [play, production]
     feedback: There are few individuals capable of reinventing the way we think about business and, ever since you've raised the question "What about gamification?" to our executives, you've been proving, more and more, to everyone in IBM and our team how right you were.
   
 

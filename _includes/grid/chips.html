@@ -1,0 +1,4 @@
+<div class="chips" role="group" aria-label="Show one field">
+  <button type="button" class="chip" data-pick="" aria-pressed="true"><svg class="icon" viewBox="-86.6 -100 173.2 200" aria-hidden="true"><use href="#mark" x="-86.6" y="-100" width="173.2" height="200"/></svg>Everything</button>{% for field in site.data.fields %}
+  <button type="button" class="chip" data-pick="{{ field.key }}" aria-pressed="false">{% include grid/icon.html name=field.key %}{{ field.name }}</button>{% endfor %}
+</div>

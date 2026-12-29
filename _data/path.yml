@@ -1,0 +1,57 @@
+# Roles, newest first. The first entry in `fields` picks the icon.
+# `map` draws the role as a branch on the map (1152 x 420): `line` is the SVG
+# path, `node` where it leaves the green line, `x` / `y` its label.
+
+- title: Gamification Supervisor
+  place: Unified Health System (SUS), Espírito Santo, remote
+  date: Sep 2026 to now
+  live: true
+  text: Researching, designing and managing games, simulations and gamified training for public health.
+  fields: [play, research, learning]
+  map: {line: M1041 230L1066 186H1126, node: 1041, x: 1032, y: 136, name: SUS, role: Gamification}
+- title: Co-Founder, Producer and Curator
+  place: Coletivo ELFO, Natal
+  date: Jun 2025 to Jun 2026
+  text: "Produced museum exhibitions end to end: budget, operations and artistic direction, plus original artworks and booklets."
+  fields: [culture, production, writing]
+  map: {line: M942 230L972 282H991L1021 230, node: 942, x: 972, y: 306, name: Coletivo ELFO, role: "Co-Founder, Curator"}
+- title: Digital Culture Project Evaluator
+  place: Espírito Santo’s Secretary of Culture
+  date: Feb 2022 to Jul 2025
+  text: Assessed 50+ cultural proposals each semester for state funding. President of the evaluation board after two semesters.
+  fields: [culture, research]
+  map: {line: M679 230L719 160H908L948 230, node: 679, x: 719, y: 128, name: Espírito Santo culture fund, role: "Project Evaluator, board president"}
+- title: Lead Game Designer
+  place: Lucid Dreams, Dubai, remote
+  date: Jan 2022 to Dec 2022
+  text: Built the core loop and main mechanics of an NFT-based game, and led live community events.
+  fields: [play]
+  map: {line: M672 230L702 282H714L744 230, node: 672, x: 702, y: 306, name: Lucid Dreams, role: Lead Game Designer}
+- title: Executive Producer
+  place: IBM, São Paulo
+  date: May 2016 to Mar 2025
+  text: Led development teams across 10+ AI-focused digital activations, plus IBM Brazil marketing’s educational and web games.
+  fields: [production, play, learning]
+  map: {line: M224 230L294 350H853L922 230, node: 224, x: 294, y: 318, name: IBM, role: Executive Producer}
+- title: Academic Ambassadors Leader
+  place: IBM, volunteer
+  date: 2022 to 2025
+  text: Supported volunteering with academic institutions across Brazil, with guest lectures, guidelines and guided visits.
+  fields: [learning]
+- title: Marketing Ambassadors Lead
+  place: IBM, volunteer
+  date: 2018 to 2025
+  text: Ran 10+ campaigns and programs for over 130 colleagues, shaped by gamification and UX research.
+  fields: [research, play]
+- title: Executive Producer and Co-Founder
+  place: Potato Cat, São Paulo
+  date: Sep 2015 to Dec 2020
+  text: Directed 10 commercial projects from concept to manufacturing, four of them crowdfunded tabletop games.
+  fields: [play, production]
+  map: {line: M172 230L212 160H546L586 230, node: 172, x: 212, y: 128, name: Potato Cat, role: "Executive Producer, Co-Founder"}
+- title: Lead Game Designer and CHRO
+  place: Blue Pixel Games
+  date: May 2014 to Apr 2016
+  text: Started as a game tester and became Chief Human Resources Officer and leading designer.
+  fields: [play]
+  map: {line: M66 230L107 300H177L218 230, node: 66, x: 107, y: 324, name: Blue Pixel Games, role: "Lead Designer, CHRO"}
