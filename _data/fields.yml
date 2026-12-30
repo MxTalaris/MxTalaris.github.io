@@ -1,5 +1,5 @@
-# The seven fields. Every item in work, path, studies, numbers and
-# testimonials.yml lists one or more of these keys under `fields`;
+# The seven fields. Every item in work, path, studies, and
+# numbers.yml lists one or more of these keys under `fields`;
 # that list is what the filter on the landing page reads.
 #
 # headline   what the page opens with when this field is selected,
