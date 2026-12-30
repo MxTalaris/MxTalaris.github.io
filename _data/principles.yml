@@ -1,10 +1,30 @@
 # The cards after "Here's what else I believe".
+# en / pt: the words, once per language (see README.md)
 
-- title: We should be growing a future together
-  text: People who can dream are the motor of progress. That’s why being a technical professional was not enough for me. I wanted to create connections, understand motivations, and learn how to lead anyone to where they really wanted to go.
-- title: Technology belongs to everyone
-  text: Innovation should be focused on real life dilemmas. Working on gamified solutions for the Brazilian health system is one of my proudest projects, and it allows me to stay true to that philosophy.
-- title: Learning makes everything less scary
-  text: Nobody should live under a system they cannot understand or question. One of my projects, the educational kit “EDUCA, AI”, lets children play as robots with real foundational concepts and learn how they operate.
-- title: Never grow just one crop
-  text: Ideas get stronger beside different ones. That’s why I navigate through so many different topics. Seven fields share the same soil here, and each one feeds the others.
+- en:
+    title: We should be growing a future together
+    text: People who can dream are the motor of progress. That’s why being a technical professional was not enough for me. I wanted to create connections, understand motivations, and learn how to lead anyone to where they really wanted to go.
+  pt:
+    title: Deveríamos estar cultivando um futuro em comum
+    text: É quem sonha que faz o mundo avançar. Por isso, uma carreira só técnica nunca me bastou. Eu queria criar conexões, entender o que move as pessoas e aprender a guiar cada uma até onde ela realmente queria chegar.
+
+- en:
+    title: Technology belongs to everyone
+    text: Innovation should be focused on real life dilemmas. Working on gamified solutions for the Brazilian health system is one of my proudest projects, and it allows me to stay true to that philosophy.
+  pt:
+    title: A tecnologia é de todo mundo
+    text: Inovar deveria ser resolver os dilemas da vida real. Criar soluções gamificadas para o SUS é um dos trabalhos que mais me dão orgulho e me mantêm fiel a essa filosofia.
+
+- en:
+    title: Learning makes everything less scary
+    text: Nobody should live under a system they cannot understand or question. One of my projects, the educational kit “EDUCA, AI”, lets children play as robots with real foundational concepts and learn how they operate.
+  pt:
+    title: Aprender faz tudo ser menos assustador
+    text: Ninguém deveria viver sob um sistema que não consegue entender nem questionar. No kit educativo “EDUCA, AI”, um dos meus projetos, as crianças brincam de ser robôs usando fundamentos reais de IA e descobrem como eles funcionam.
+
+- en:
+    title: Never grow just one crop
+    text: Ideas get stronger beside different ones. That’s why I navigate through so many different topics. Seven fields share the same soil here, and each one feeds the others.
+  pt:
+    title: Fuja da monocultura
+    text: Uma ideia fica mais forte quando cresce ao lado de outras bem diferentes. É por isso que transito por tantos assuntos. Aqui, sete áreas dividem o mesmo solo, e uma alimenta a outra.

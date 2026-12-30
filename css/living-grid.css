@@ -111,12 +111,22 @@ section > .inner { padding-top: 48px; padding-bottom: 72px; }
 .switch-bar .chip .icon { width: 24px; height: 28px; }
 .js section, .js footer { scroll-margin-top: 68px; }
 
+/* Language: two halves of one long cell */
+.lang { display: flex; order: 1; flex: none; }
+.lang a { display: flex; align-items: center; min-height: 44px; color: var(--cloud); font-size: 15px; font-weight: 600; text-decoration: none; }
+.lang span { display: flex; align-items: center; justify-content: center; width: 50px; height: 34px; background: var(--shadow); transition: background-color .15s; }
+.lang a:first-child span { padding-left: 6px; clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%); }
+.lang a:last-child span { padding-right: 6px; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%); }
+.lang a:hover span { background: var(--deep); }
+.lang [aria-current] span, .lang [aria-current]:hover span { background: var(--leaf); color: var(--deep); }
+
 /* Header */
 .hero { position: relative; overflow: hidden; }
 .nav-row { position: relative; z-index: 1; background: var(--sky); }
 .nav-row .inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 40px; padding-top: 18px; padding-bottom: 18px; }
 .brand { display: flex; align-items: center; gap: 14px; min-height: 56px; color: inherit; font: 700 24px/1 var(--display); letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
 .brand .icon { width: 48px; height: 55px; }
+.nav-row .links { margin-left: auto; }
 .hero-body { position: relative; }
 .hero-body > .inner { position: relative; padding-bottom: 256px; pointer-events: none; }
 .hero-body > .inner a, .hero-body > .inner button, .hero-body > .inner h1, .hero-body > .inner p { pointer-events: auto; }
@@ -230,7 +240,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 5px; text-d
 .role > div > p { flex: 1.4 1 380px; }
 .role h3 { font-size: 24px; line-height: 1.12; margin-bottom: 4px; }
 .empty { padding: 28px 0; border-top: 2px solid var(--mist); font-size: 20px; }
-.quotes { margin-top: 72px; }
+.quotes { margin-top: 72px; scroll-margin-top: 108px; }
 .quotes-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
 .track { display: flex; gap: 28px; margin-top: 40px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .track::-webkit-scrollbar { display: none; }
@@ -248,6 +258,8 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 5px; text-d
 .quotes blockquote { font-size: 19px; line-height: 1.5; }
 .quotes .brief { font-size: 24px; line-height: 1.42; }
 .quotes figcaption { display: flex; align-items: center; gap: 18px; font-size: 16px; line-height: 1.4; }
+.quotes-note { margin-top: 24px; font-size: 15px; }
+.quotes-note a { color: var(--sky-text); font-weight: 600; text-underline-offset: 4px; }
 .quotes img { flex: none; width: 72px; height: 83px; object-fit: cover; clip-path: var(--hex); }
 
 /* Contact */
@@ -270,6 +282,9 @@ footer .license a { color: inherit; font-weight: 600; text-underline-offset: 4px
 .cv-close .x { fill: none; stroke: #FFFFFF; stroke-width: 14; }
 .cv ul { display: grid; gap: 12px; }
 .cv .btn { width: 100%; }
+.ask { width: min(520px, calc(100% - 32px)); }
+.ask .lead + p { margin-top: 10px; }
+.ask li { display: flex; justify-content: center; }
 .cv-note { padding-left: 24px; font-size: 15px; }
 .cv-note a { color: var(--sky-text); font-weight: 600; }
 
@@ -282,7 +297,11 @@ footer .license a { color: inherit; font-weight: 600; text-underline-offset: 4px
 
 @media (max-width: 820px) {
 	:root { --margin: 22px; }
-	.nav-row .links { column-gap: 19px; }
+	.nav-row .inner { column-gap: 8px; }
+	.nav-row .links { column-gap: 19px; order: 2; width: 100%; margin-left: 0; }
+	/* The name gives way so the language switch stays beside it */
+	.brand { gap: 8px; font-size: clamp(16px, 5vw, 24px); }
+	.brand .icon { width: 40px; height: 46px; }
 	.hero-art { right: -229px; top: -82px; transform: scale(.5); }
 	.hero-text, .hero-switch { width: auto; }
 	.hero-text { padding-top: 420px; }
@@ -290,7 +309,7 @@ footer .license a { color: inherit; font-weight: 600; text-underline-offset: 4px
 	.voice .h1 { font-size: 34px; }
 	.voice.off { display: none; } /* no gap under a short heading; the script holds the buttons still */
 	.cv-body { padding: 28px 24px 44px; }
-	.cv .btn { padding: 0 20px; font-size: 16px; }
+	.cv .btn { padding: 0 20px; font-size: 16px; line-height: 1.2; text-align: center; white-space: normal; }
 	.cv .lead { font-size: 18px; }
 	.h2 { font-size: 56px; }
 	.h3, .feature .h3 { font-size: 36px; }
@@ -315,6 +334,11 @@ footer .license a { color: inherit; font-weight: 600; text-underline-offset: 4px
 	/* Seven pieces first on a phone; the button opens the rest */
 	.js body:not(.filtered) .short .card:nth-child(n+8) { display: none; }
 	.js body:not(.filtered) .short + .more { display: flex; }
+}
+
+@media (max-width: 380px) {
+	.nav-row .links { column-gap: 12px; }
+	.nav-row .links .lnk { font-size: 16px; }
 }
 
 @media (min-width: 821px) { .card.wide { grid-column: span 2; } }

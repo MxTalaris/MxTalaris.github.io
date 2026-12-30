@@ -1,0 +1,192 @@
+# Every sentence of the landing page that is not in a list of its own
+# (work, fields, path, studies, principles, numbers, testimonials, cvs).
+# Each entry has the English and the Portuguese one under the other.
+#
+# Text with a colon followed by a space needs "quotes" around it.
+
+# ---- Search engines and shared links ----
+
+description:
+  en: Multi-disciplinary creative and people leader in Brazil. I lead meaning and creativity into brand new experiences.
+  pt: Liderança criativa e de pessoas com atuação multidisciplinar, direto do Brasil. Faço experiências inéditas com propósito e criatividade.
+
+# ---- Menu ----
+
+skip:
+  en: Skip to the work
+  pt: Pular para os projetos
+menu:
+  en: Main
+  pt: Principal
+to_top:
+  en: Back to the top
+  pt: Voltar ao topo
+nav_work:
+  en: Work
+  pt: Projetos
+nav_fields:
+  en: Fields
+  pt: Áreas
+nav_about:
+  en: About
+  pt: Sobre
+nav_path:
+  en: Path
+  pt: Trajetória
+nav_contact:
+  en: Contact
+  pt: Contato
+language:
+  en: Language
+  pt: Idioma
+
+# ---- Opening (the other openings are in fields.yml) ----
+
+headline:
+  en: I lead meaning and creativity into brand new experiences
+  pt: Faço experiências inéditas com propósito e criatividade
+lead:
+  en: Multi-disciplinary creative and people leader in Brazil.
+  pt: Liderança criativa e de pessoas com atuação multidisciplinar, direto do Brasil.
+see_work:
+  en: See the work
+  pt: Ver os projetos
+choose:
+  en: Or select the topic that interests you most
+  pt: Ou escolha o assunto que mais te interessa
+portrait:
+  en: Portrait of Kevin Talarico, with long blond hair, round glasses and headphones, in a grid of leaves, solar panels and circuit boards
+  pt: Retrato de Kevin Talarico, com cabelo loiro comprido, óculos redondos e fones de ouvido, em uma malha de folhas, painéis solares e placas de circuito
+
+# ---- Field filter ----
+# {n} is the number of pieces, {field} the field, {list} the other fields.
+
+filter:
+  en: Show one field
+  pt: Mostrar uma área
+everything:
+  en: Everything
+  pt: Tudo
+see_all:
+  en: See all {n} pieces
+  pt: Ver todos os {n} projetos
+show_all:
+  en: Show all {n}
+  pt: Mostrar todos os {n}
+show_only:
+  en: Show only {field}
+  pt: Mostrar só {field}
+status_all:
+  en: Everything, from every field.
+  pt: Tudo, de todas as áreas.
+status_one:
+  en: "{n} piece in {field}"
+  pt: "{n} projeto em {field}"
+status_many:
+  en: "{n} pieces in {field}"
+  pt: "{n} projetos em {field}"
+status_mixed:
+  en: ", mixed with {list}"
+  pt: ", com um pouco de {list}"
+see:
+  en: See
+  pt: Ver
+joiner:
+  en: and
+  pt: e
+
+# ---- About ----
+
+belief:
+  en: Who I am and what I believe
+  pt: Quem eu sou e no que acredito
+about:
+  en: "I have worn many hats: nearly nine years of corporate production, four crowdfunded games, activity kits that teach AI to children, two books of my own. What holds them together is mixing disciplines until something new appears."
+  pt: "Já fiz de tudo um pouco: quase nove anos de produção corporativa, quatro jogos lançados por financiamento coletivo, kits de atividades que ensinam IA para crianças, dois livros só meus. O que une tudo isso é a vontade de misturar disciplinas até surgir algo novo."
+facts:
+  en: They/them. Portuguese and English at C2, French and Spanish at B1.
+  pt: Elu/delu. Português e inglês em nível C2, francês e espanhol em nível B1.
+compass:
+  en: I want the solarpunk future, and I want it sooner. So I push technology forward in the direction of care, play and living things.
+  pt: Quero o futuro solarpunk, e quero pra ontem. Por isso, acelero a tecnologia rumo ao cuidado, ao brincar e a tudo o que é vivo.
+creed:
+  en: "Here's what else I believe:"
+  pt: "Outras ideias nas quais acredito:"
+studies:
+  en: Studies and certificates
+  pt: Formação e certificados
+
+# ---- Path ----
+
+path_intro:
+  en: The green line is me. Each blue line is a role that branched off, often several at once.
+  pt: A linha verde sou eu. Cada linha azul é um trabalho que brotou pelo caminho, muitas vezes com vários crescendo ao mesmo tempo.
+map:
+  en: Map of roles from 2014 to now
+  pt: Mapa de trabalhos de 2014 até agora
+map_detail:
+  en: Seven roles branch off one line and often overlap. The list below has every detail.
+  pt: Sete trabalhos brotam de uma linha e muitas vezes se sobrepõem. A lista abaixo traz todos os detalhes.
+path_empty:
+  en: No job title for this one yet. It lives in the studies and the books above.
+  pt: Esta área ainda não virou cargo. Por enquanto, ela vive nos estudos e nos livros aqui em cima.
+quotes:
+  en: Don’t trust me, ask them!
+  pt: Não acredite em mim, pergunte a quem trabalhou comigo!
+quote_prev:
+  en: Previous testimonial
+  pt: Depoimento anterior
+quote_next:
+  en: Next testimonial
+  pt: Próximo depoimento
+# Under the testimonials, on the Portuguese page only. The link opens the English page.
+quotes_note:
+  pt: Essas recomendações foram feitas originalmente
+quotes_note_link:
+  pt: em inglês
+
+# ---- Contact ----
+
+contact:
+  en: Let’s grow something
+  pt: Vamos cultivar novas ideias
+contact_lead:
+  en: A game, an exhibition, a book, a system that needs people to care about it.
+  pt: Um jogo, uma exposição, um livro ou um sistema que precisa de pessoas que se importem de verdade.
+write:
+  en: Write to me
+  pt: Fale comigo
+portfolio:
+  en: Cultural portfolio (PDF)
+  pt: Portfólio cultural (PDF)
+license:
+  en: The code of this page is free to use under the
+  pt: O código desta página é de uso livre sob a
+license_name:
+  en: MIT License
+  pt: Licença MIT
+
+# ---- CV window ----
+
+cv:
+  en: CV
+  pt: Currículo (em inglês)
+cv_intro:
+  en: If only that was this easy. Having multiple technical and artistic backgrounds makes it really hard to create a "one size fits all" curriculum. So feel free to select whichever suits better what you're looking for
+  pt: Quem dera fosse simples assim. Com experiências muito distintas, tanto técnicas quanto artísticas, fica bem difícil fazer um currículo "tamanho único". Então fique à vontade para escolher o que mais combina com o que você procura.
+cv_note:
+  en: All CVs are ATS optimized, made with Summa Vitae, a CV manager developed by yours truly. You can always ask for a _human first_ copy of the files by [e-mailing me](mailto:kevintalarico@hotmail.com){:target="_blank" rel="noopener"}
+  pt: Todos os currículos são otimizados para ATS e feitos no Summa Vitae, um gerenciador de currículos criado por esta pessoa que vos fala. Se preferir uma versão _feita para humanos_, é só [me pedir por e-mail](mailto:kevintalarico@hotmail.com){:target="_blank" rel="noopener"}
+close:
+  en: Close
+  pt: Fechar
+
+# ---- Language question ----
+# Only the English page asks it, to people who seem to read Portuguese or be in
+# Brazil. Both languages show at once, in case the guess is wrong.
+
+ask_title: Prefere ler em português?
+ask_text: Esta página também está disponível em português do Brasil.
+ask_text_en: This page is also available in Brazilian Portuguese.
+ask_yes: Ver em português
+ask_no: Continue in English

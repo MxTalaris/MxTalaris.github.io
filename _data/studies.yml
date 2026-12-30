@@ -1,11 +1,46 @@
-- {title: B.Ed. in Pedagogy, place: "Unica University, 2024 to 2025", fields: [learning]}
-- {title: A.S. in Game Development, place: "FATEC SCS, 2015 to 2019", fields: [play, production]}
-- {title: Introduction to Psychoanalysis, place: "Casa do Saber, 2025", fields: [psyche]}
-- {title: Gamification, place: "University of Pennsylvania, 2020", fields: [play, learning]}
-- {title: Gamification Open Mind, place: "PUC SP, 2019", fields: [play]}
-- {title: Complete Manager Course, place: "Section AI, 2022", fields: [production]}
-- {title: Design Thinking Co-Creator, place: "IBM, level 3, 2021", fields: [research, production]}
-- {title: Agile Advocate, place: "IBM, level 2, 2021", fields: [production]}
-- {title: Recognized Speaker and Teacher, place: "IBM, 2019", fields: [learning]}
-- {title: Mental Health Ally, place: "IBM, 2021", fields: [psyche]}
-- {title: Accessibility Advocate, place: "IBM, 2018", fields: [research]}
+# Studies and certificates, in order. fields: keys from fields.yml.
+# en / pt: the words, once per language (see README.md)
+
+- en: {title: B.Ed. in Pedagogy, place: "Unica University, 2024 to 2025"}
+  pt: {title: Pedagogia (licenciatura), place: "Unica, 2024 a 2025"}
+  fields: [learning]
+
+- en: {title: A.S. in Game Development, place: "FATEC SCS, 2015 to 2019"}
+  pt: {title: Tecnologia em Jogos Digitais, place: "FATEC SCS, 2015 a 2019"}
+  fields: [play, production]
+
+- en: {title: Introduction to Psychoanalysis, place: "Casa do Saber, 2025"}
+  pt: {title: Introdução à Psicanálise, place: "Casa do Saber, 2025"}
+  fields: [psyche]
+
+- en: {title: Gamification, place: "University of Pennsylvania, 2020"}
+  pt: {title: Gamificação, place: "Universidade da Pensilvânia, 2020"}
+  fields: [play, learning]
+
+- en: {title: Gamification Open Mind, place: "PUC SP, 2019"}
+  pt: {title: Gamification Open Mind, place: "PUC-SP, 2019"}
+  fields: [play]
+
+- en: {title: Complete Manager Course, place: "Section AI, 2022"}
+  pt: {title: Curso Completo de Gestão, place: "Section AI, 2022"}
+  fields: [production]
+
+- en: {title: Design Thinking Co-Creator, place: "IBM, level 3, 2021"}
+  pt: {title: Design Thinking Co-Creator, place: "IBM, nível 3, 2021"}
+  fields: [research, production]
+
+- en: {title: Agile Advocate, place: "IBM, level 2, 2021"}
+  pt: {title: Agile Advocate, place: "IBM, nível 2, 2021"}
+  fields: [production]
+
+- en: {title: Recognized Speaker and Teacher, place: "IBM, 2019"}
+  pt: {title: Reconhecimento como Palestrante e Docente, place: "IBM, 2019"}
+  fields: [learning]
+
+- en: {title: Mental Health Ally, place: "IBM, 2021"}
+  pt: {title: Apoio à Saúde Mental, place: "IBM, 2021"}
+  fields: [psyche]
+
+- en: {title: Accessibility Advocate, place: "IBM, 2018"}
+  pt: {title: Promoção da Acessibilidade, place: "IBM, 2018"}
+  fields: [research]

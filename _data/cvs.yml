@@ -1,9 +1,27 @@
 # The buttons in the CV window, in order.
-- name: Multi-disciplinary creative leader
+# url is the file both languages open. For a CV written in Portuguese,
+# add its own `url` under `pt` and that one is used there instead.
+
+- en:
+    name: Multi-disciplinary creative leader
+  pt:
+    name: Liderança criativa multidisciplinar
   url: https://drive.google.com/file/d/1nePLKdrSgMHl9ob-eqkb-p1HWFXji3K6/view?usp=drive_link
-- name: Innovation leader
+
+- en:
+    name: Innovation leader
+  pt:
+    name: Liderança em inovação
   url: https://drive.google.com/file/d/1lMgnM4o14ryMzvMNWDOzgpmXCL2eTSzK/view?usp=sharing
-- name: Senior Project Manager
+
+- en:
+    name: Senior Project Manager
+  pt:
+    name: Gerência sênior de projetos
   url: https://drive.google.com/file/d/1GN-X1zd6-3V229eX5oxNreVZECC-E6XE/view?usp=sharing
-- name: Games Executive Producer
+
+- en:
+    name: Games Executive Producer
+  pt:
+    name: Produção executiva de jogos
   url: https://drive.google.com/file/d/1BBFwDImRiUih6h-Uv5ijvUyaswnuLuD0/view?usp=sharing

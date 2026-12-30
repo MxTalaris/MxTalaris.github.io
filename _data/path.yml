@@ -1,57 +1,149 @@
 # Roles, newest first. The first entry in `fields` picks the icon.
+# en / pt: the words, once per language (see README.md). `map_name` and
+# `map_role` are the short label on the map, so keep them short.
 # `map` draws the role as a branch on the map (1152 x 420): `line` is the SVG
 # path, `node` where it leaves the green line, `x` / `y` its label.
 
-- title: Gamification Supervisor
-  place: Unified Health System (SUS), Espírito Santo, remote
-  date: Sep 2026 to now
+- en:
+    title: Gamification Supervisor
+    place: Unified Health System (SUS), Espírito Santo, remote
+    date: Sep 2026 to now
+    text: Researching, designing and managing games, simulations and gamified training for public health.
+    map_name: SUS
+    map_role: Gamification
+  pt:
+    title: Supervisão de Gamificação
+    place: Sistema Único de Saúde (SUS), Espírito Santo, remoto
+    date: Desde set 2026
+    text: Pesquiso, crio e coordeno jogos, simulações e treinamentos gamificados para a saúde pública.
+    map_name: SUS
+    map_role: Gamificação
   live: true
-  text: Researching, designing and managing games, simulations and gamified training for public health.
   fields: [play, research, learning]
-  map: {line: M1041 230L1066 186H1126, node: 1041, x: 1032, y: 136, name: SUS, role: Gamification}
-- title: Co-Founder, Producer and Curator
-  place: Coletivo ELFO, Natal
-  date: Jun 2025 to Jun 2026
-  text: "Produced museum exhibitions end to end: budget, operations and artistic direction, plus original artworks and booklets."
+  map: {line: M1041 230L1066 186H1126, node: 1041, x: 1032, y: 136}
+
+- en:
+    title: Co-Founder, Producer and Curator
+    place: Coletivo ELFO, Natal
+    date: Jun 2025 to Jun 2026
+    text: "Produced museum exhibitions end to end: budget, operations and artistic direction, plus original artworks and booklets."
+    map_name: Coletivo ELFO
+    map_role: Co-Founder, Curator
+  pt:
+    title: Cofundação, Produção e Curadoria
+    place: Coletivo ELFO, Natal
+    date: Jun 2025 a jun 2026
+    text: "Produzi exposições de museu de ponta a ponta: orçamento, operação e direção artística, além de obras e livretos originais."
+    map_name: Coletivo ELFO
+    map_role: Cofundação, Curadoria
   fields: [culture, production, writing]
-  map: {line: M942 230L972 282H991L1021 230, node: 942, x: 972, y: 306, name: Coletivo ELFO, role: "Co-Founder, Curator"}
-- title: Digital Culture Project Evaluator
-  place: Espírito Santo’s Secretary of Culture
-  date: Feb 2022 to Jul 2025
-  text: Assessed 50+ cultural proposals each semester for state funding. President of the evaluation board after two semesters.
+  map: {line: M942 230L972 282H991L1021 230, node: 942, x: 972, y: 306}
+
+- en:
+    title: Digital Culture Project Evaluator
+    place: Espírito Santo’s Secretary of Culture
+    date: Feb 2022 to Jul 2025
+    text: Assessed 50+ cultural proposals each semester for state funding. President of the evaluation board after two semesters.
+    map_name: Espírito Santo culture fund
+    map_role: Project Evaluator, board president
+  pt:
+    title: Avaliação de Projetos de Cultura Digital
+    place: Secretaria da Cultura do Espírito Santo
+    date: Fev 2022 a jul 2025
+    text: Avaliei mais de 50 propostas culturais por semestre para financiamento estadual. Depois de dois semestres, assumi a presidência da banca avaliadora.
+    map_name: Fundo de cultura do Espírito Santo
+    map_role: Avaliação, presidência da banca
   fields: [culture, research]
-  map: {line: M679 230L719 160H908L948 230, node: 679, x: 719, y: 128, name: Espírito Santo culture fund, role: "Project Evaluator, board president"}
-- title: Lead Game Designer
-  place: Lucid Dreams, Dubai, remote
-  date: Jan 2022 to Dec 2022
-  text: Built the core loop and main mechanics of an NFT-based game, and led live community events.
+  map: {line: M679 230L719 160H908L948 230, node: 679, x: 719, y: 128}
+
+- en:
+    title: Lead Game Designer
+    place: Lucid Dreams, Dubai, remote
+    date: Jan 2022 to Dec 2022
+    text: Built the core loop and main mechanics of an NFT-based game, and led live community events.
+    map_name: Lucid Dreams
+    map_role: Lead Game Designer
+  pt:
+    title: Liderança de Game Design
+    place: Lucid Dreams, Dubai, remoto
+    date: Jan 2022 a dez 2022
+    text: Criei o core loop e as principais mecânicas de um jogo baseado em NFT e conduzi eventos ao vivo com a comunidade.
+    map_name: Lucid Dreams
+    map_role: Líder de Game Design
   fields: [play]
-  map: {line: M672 230L702 282H714L744 230, node: 672, x: 702, y: 306, name: Lucid Dreams, role: Lead Game Designer}
-- title: Executive Producer
-  place: IBM, São Paulo
-  date: May 2016 to Mar 2025
-  text: Led development teams across 10+ AI-focused digital activations, plus IBM Brazil marketing’s educational and web games.
+  map: {line: M672 230L702 282H714L744 230, node: 672, x: 702, y: 306}
+
+- en:
+    title: Executive Producer
+    place: IBM, São Paulo
+    date: May 2016 to Mar 2025
+    text: Led development teams across 10+ AI-focused digital activations, plus IBM Brazil marketing’s educational and web games.
+    map_name: IBM
+    map_role: Executive Producer
+  pt:
+    title: Produção Executiva
+    place: IBM, São Paulo
+    date: Mai 2016 a mar 2025
+    text: Liderei equipes de desenvolvimento em mais de 10 ativações digitais com foco em IA, além dos jogos educativos e web do marketing da IBM Brasil.
+    map_name: IBM
+    map_role: Produção Executiva
   fields: [production, play, learning]
-  map: {line: M224 230L294 350H853L922 230, node: 224, x: 294, y: 318, name: IBM, role: Executive Producer}
-- title: Academic Ambassadors Leader
-  place: IBM, volunteer
-  date: 2022 to 2025
-  text: Supported volunteering with academic institutions across Brazil, with guest lectures, guidelines and guided visits.
+  map: {line: M224 230L294 350H853L922 230, node: 224, x: 294, y: 318}
+
+- en:
+    title: Academic Ambassadors Leader
+    place: IBM, volunteer
+    date: 2022 to 2025
+    text: Supported volunteering with academic institutions across Brazil, with guest lectures, guidelines and guided visits.
+  pt:
+    title: Liderança de Embaixadores Acadêmicos
+    place: IBM, voluntariado
+    date: 2022 a 2025
+    text: Apoiei o voluntariado junto a instituições de ensino de todo o Brasil, com palestras, materiais de orientação e visitas guiadas.
   fields: [learning]
-- title: Marketing Ambassadors Lead
-  place: IBM, volunteer
-  date: 2018 to 2025
-  text: Ran 10+ campaigns and programs for over 130 colleagues, shaped by gamification and UX research.
+
+- en:
+    title: Marketing Ambassadors Lead
+    place: IBM, volunteer
+    date: 2018 to 2025
+    text: Ran 10+ campaigns and programs for over 130 colleagues, shaped by gamification and UX research.
+  pt:
+    title: Liderança de Embaixadores de Marketing
+    place: IBM, voluntariado
+    date: 2018 a 2025
+    text: Conduzi mais de 10 campanhas e programas para mais de 130 colegas, com base em gamificação e pesquisa em UX.
   fields: [research, play]
-- title: Executive Producer and Co-Founder
-  place: Potato Cat, São Paulo
-  date: Sep 2015 to Dec 2020
-  text: Directed 10 commercial projects from concept to manufacturing, four of them crowdfunded tabletop games.
+
+- en:
+    title: Executive Producer and Co-Founder
+    place: Potato Cat, São Paulo
+    date: Sep 2015 to Dec 2020
+    text: Directed 10 commercial projects from concept to manufacturing, four of them crowdfunded tabletop games.
+    map_name: Potato Cat
+    map_role: Executive Producer, Co-Founder
+  pt:
+    title: Produção Executiva e Cofundação
+    place: Potato Cat, São Paulo
+    date: Set 2015 a dez 2020
+    text: Dirigi 10 projetos comerciais, do conceito à fabricação, quatro deles jogos de mesa lançados por financiamento coletivo.
+    map_name: Potato Cat
+    map_role: Produção Executiva, Cofundação
   fields: [play, production]
-  map: {line: M172 230L212 160H546L586 230, node: 172, x: 212, y: 128, name: Potato Cat, role: "Executive Producer, Co-Founder"}
-- title: Lead Game Designer and CHRO
-  place: Blue Pixel Games
-  date: May 2014 to Apr 2016
-  text: Started as a game tester and became Chief Human Resources Officer and leading designer.
+  map: {line: M172 230L212 160H546L586 230, node: 172, x: 212, y: 128}
+
+- en:
+    title: Lead Game Designer and CHRO
+    place: Blue Pixel Games
+    date: May 2014 to Apr 2016
+    text: Started as a game tester and became Chief Human Resources Officer and leading designer.
+    map_name: Blue Pixel Games
+    map_role: Lead Designer, CHRO
+  pt:
+    title: Liderança de Game Design e CHRO
+    place: Blue Pixel Games
+    date: Mai 2014 a abr 2016
+    text: Comecei testando jogos e cheguei à diretoria de Recursos Humanos e à liderança de game design.
+    map_name: Blue Pixel Games
+    map_role: Designer Líder, CHRO
   fields: [play]
-  map: {line: M66 230L107 300H177L218 230, node: 66, x: 107, y: 324, name: Blue Pixel Games, role: "Lead Designer, CHRO"}
+  map: {line: M66 230L107 300H177L218 230, node: 66, x: 107, y: 324}

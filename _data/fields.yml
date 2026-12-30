@@ -2,63 +2,119 @@
 # numbers.yml lists one or more of these keys under `fields`;
 # that list is what the filter on the landing page reads.
 #
+# en / pt    the words, once per language (see README.md)
 # headline   what the page opens with when this field is selected,
-# lead       and the line under it (for "Everything", see landing in _config.yml)
+# lead       and the line under it (for "Everything", see text.yml)
 # x / y      place of the cell in the flower drawing
 
-- key: play
-  headline: I help people translate what matters into play
-  lead: All-in-one game design lead and gamification consultant based in Brazil
-  name: Play
-  about: Game design, gamification
-  text: Ten tabletop games at Potato Cat, web games and escape rooms at IBM, and now gamification for public health.
+- en:
+    headline: I help people translate what matters into play
+    lead: All-in-one game design lead and gamification consultant based in Brazil
+    name: Play
+    about: Game design, gamification
+    text: Ten tabletop games at Potato Cat, web games and escape rooms at IBM, and now gamification for public health.
+  pt:
+    headline: Ajudo pessoas a transformar em jogo o que importa de verdade
+    lead: Liderança generalista em game design e consultoria em gamificação, direto do Brasil
+    name: Jogos
+    about: Game design, gamificação
+    text: Dez jogos de mesa na Potato Cat, jogos web e escape rooms na IBM e, agora, gamificação para a saúde pública.
+  key: play
   x: 91.8
   y: -159
-- key: culture
-  headline: I enable, idealize, and support cultural projects that make real-world impact
-  lead: Cultural producer and curator with years of governmental experience in Brazil
-  name: Culture
-  about: Exhibitions, public arts funding
-  text: A Christmas museum co-founded in Natal, and 50+ public arts proposals evaluated each semester.
+
+- en:
+    headline: I enable, idealize, and support cultural projects that make real-world impact
+    lead: Cultural producer and curator with years of governmental experience in Brazil
+    name: Culture
+    about: Exhibitions, public arts funding
+    text: A Christmas museum co-founded in Natal, and 50+ public arts proposals evaluated each semester.
+  pt:
+    headline: Idealizo, viabilizo e apoio projetos culturais que fazem diferença no mundo real
+    lead: Produção cultural e curadoria, com anos de experiência no setor público brasileiro
+    name: Cultura
+    about: Exposições, fomento público às artes
+    text: Um museu natalino que ajudei a fundar em Natal e mais de 50 propostas culturais avaliadas por semestre.
+  key: culture
   x: 183.6
   y: 0
-- key: production
-  headline: I make ideas become reality by streamlining creativity with method
-  lead: End-to-end producer and project manager based in Brazil
-  name: Production
-  about: Project and executive production
-  text: Nearly nine years at IBM, leading teams from first idea to opening day.
+
+- en:
+    headline: I make ideas become reality by streamlining creativity with method
+    lead: End-to-end producer and project manager based in Brazil
+    name: Production
+    about: Project and executive production
+    text: Nearly nine years at IBM, leading teams from first idea to opening day.
+  pt:
+    headline: Tiro ideias do papel unindo criatividade e método
+    lead: Produção e gestão de projetos de ponta a ponta, direto do Brasil
+    name: Produção
+    about: Produção executiva e de projetos
+    text: Quase nove anos na IBM, liderando equipes da primeira ideia ao dia da estreia.
+  key: production
   x: 91.8
   y: 159
-- key: learning
-  headline: I design fun and immersive pathways to connect people to what they need to learn
-  lead: Multi-platform instructional designer based in Brazil
-  name: Learning
-  about: Pedagogy, AI education
-  text: A degree in pedagogy, AI made playable for children, and exams rebuilt as boss battles.
+
+- en:
+    headline: I design fun and immersive pathways to connect people to what they need to learn
+    lead: Multi-platform instructional designer based in Brazil
+    name: Learning
+    about: Pedagogy, AI education
+    text: A degree in pedagogy, AI made playable for children, and exams rebuilt as boss battles.
+  pt:
+    headline: Crio caminhos divertidos e imersivos que levam as pessoas ao que elas precisam aprender
+    lead: Design instrucional para múltiplas plataformas, direto do Brasil
+    name: Aprendizagem
+    about: Pedagogia, educação em IA
+    text: Licenciatura em pedagogia, IA que vira brincadeira de criança e provas que viraram batalhas de chefão.
+  key: learning
   x: -91.8
   y: 159
-- key: research
-  headline: I investigate new ways to work, create, learn, and live, through the union of multiple crafts
-  lead: UX Researcher with enterprise, government, and entertainment experience based in Brazil
-  name: Research
-  about: UX research
-  text: Insights from 130+ marketing colleagues at IBM Brazil, turned into campaigns made for them.
+
+- en:
+    headline: I investigate new ways to work, create, learn, and live, through the union of multiple crafts
+    lead: UX Researcher with enterprise, government, and entertainment experience based in Brazil
+    name: Research
+    about: UX research
+    text: Insights from 130+ marketing colleagues at IBM Brazil, turned into campaigns made for them.
+  pt:
+    headline: Investigo novos jeitos de trabalhar, criar, aprender e viver, a partir da união de vários ofícios
+    lead: Pesquisa em UX com experiência em empresas, governo e entretenimento, direto do Brasil
+    name: Pesquisa
+    about: Pesquisa em UX
+    text: O que descobri com mais de 130 colegas de marketing da IBM Brasil virou campanhas feitas sob medida para essas pessoas.
+  key: research
   x: -183.6
   y: 0
-- key: writing
-  headline: I create universes that hold our most intimate reflections
-  lead: Self-published book author with 2 released titles and many other participations based in Brazil
-  name: Writing
-  about: Books, narratives
-  text: Two books of my own, a part in four collective titles, and the stories inside the games and exhibitions.
+
+- en:
+    headline: I create universes that hold our most intimate reflections
+    lead: Self-published book author with 2 released titles and many other participations based in Brazil
+    name: Writing
+    about: Books, narratives
+    text: Two books of my own, a part in four collective titles, and the stories inside the games and exhibitions.
+  pt:
+    headline: Crio universos carregados com nossas reflexões mais íntimas
+    lead: Autoria independente, com 2 livros publicados e participação em muitos outros, direto do Brasil
+    name: Escrita
+    about: Livros, narrativas
+    text: Dois livros só meus, participação em quatro obras coletivas e as histórias dentro dos jogos e das exposições.
+  key: writing
   x: -91.8
   y: -159
-- key: psyche
-  headline: I explore the human mind to create experiences that really resonate
-  lead: Psychoanalysis apprentice who also creates art based in Brazil
-  name: Psyche
-  about: Psychoanalysis
-  text: Studies in psychoanalysis, and books that ask how we love and why we exist.
+
+- en:
+    headline: I explore the human mind to create experiences that really resonate
+    lead: Psychoanalysis apprentice who also creates art based in Brazil
+    name: Psyche
+    about: Psychoanalysis
+    text: Studies in psychoanalysis, and books that ask how we love and why we exist.
+  pt:
+    headline: Exploro a mente humana para criar experiências que mexem com a gente de verdade
+    lead: Aprendiz de psicanálise que também cria arte, direto do Brasil
+    name: Psique
+    about: Psicanálise
+    text: Estudos em psicanálise e livros que perguntam como amamos e por que existimos.
+  key: psyche
   x: 0
   y: 0

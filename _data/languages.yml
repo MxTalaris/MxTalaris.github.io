@@ -1,0 +1,15 @@
+# The languages of the landing page. The first one is the default.
+# key    the name of its blocks in every other file here, and `lang` in its page
+# code   what browsers and search engines are told
+# path   where its page lives
+
+- key: en
+  code: en-US
+  path: /
+  short: EN
+  name: English
+- key: pt
+  code: pt-BR
+  path: /pt/
+  short: PT
+  name: Português

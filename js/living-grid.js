@@ -3,6 +3,7 @@
 	'use strict';
 
 	var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+	var words = JSON.parse(document.getElementById('words').textContent);
 	var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 	/* ---- Field filter ---- */
@@ -29,8 +30,8 @@
 		return !field || el.getAttribute(attr).split(' ').indexOf(field) > -1;
 	}
 
-	function list(words) {
-		return words.length < 2 ? words.join('') : words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1];
+	function list(names) {
+		return names.length < 2 ? names.join('') : names.slice(0, -1).join(', ') + ' ' + words.and + ' ' + names[names.length - 1];
 	}
 
 	function describe(field) {
@@ -38,8 +39,10 @@
 		var touched = order.filter(function (key) {
 			return key !== field && cards.some(function (c) { return has(c, 'data-fields', key); });
 		}).map(function (key) { return names[key]; });
-		return cards.length + (cards.length === 1 ? ' piece' : ' pieces') + ' in ' + names[field] +
-			(touched.length ? ', mixed with ' + list(touched) : '') + '.';
+		return {
+			count: (cards.length === 1 ? words.one : words.many).replace('{n}', cards.length).replace('{field}', names[field]),
+			mixed: touched.length ? words.mixed.replace('{list}', list(touched)) : ''
+		};
 	}
 
 	function apply(field) {
@@ -59,8 +62,9 @@
 		cells.forEach(function (c) { c.el.classList.toggle('dim', !!field && c.field !== field); });
 		voices.forEach(function (v) { v.classList.toggle('off', v.getAttribute('data-voice') !== field); });
 		document.body.classList.toggle('filtered', !!field);
-		status.textContent = field ? describe(field) : everything;
-		result.textContent = field ? 'See ' + status.textContent.split(',')[0].replace(/\.$/, '') : all;
+		var said = field && describe(field);
+		status.textContent = field ? said.count + said.mixed + '.' : everything;
+		result.textContent = field ? words.see + ' ' + said.count : all;
 		var chip = bar.querySelector('.chip[aria-pressed="true"]'), row = bar.querySelector('.chips');
 		turn(0, 'instant');
 		if (chip) row.scrollLeft = chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2;
@@ -166,6 +170,39 @@
 	document.getElementById('cv-open').addEventListener('click', function () { cv.showModal(); });
 	document.getElementById('cv-close').addEventListener('click', function () { cv.close(); });
 	cv.addEventListener('click', function (e) { if (e.target === cv) cv.close(); }); /* the backdrop */
+
+	/* ---- Language ----
+	   Each language is a page of its own. The choice is kept in this browser
+	   only; the head of the English page reads it on the next visit. */
+
+	function remember(lang) { try { localStorage.setItem('lang', lang); } catch (e) { /* private window */ } }
+	function chosen() { try { return localStorage.getItem('lang'); } catch (e) { return null; } }
+
+	/* The links lead to the same field and section in the other language. */
+	$$('a[data-lang]').forEach(function (a) {
+		var home = a.getAttribute('href').split('#')[0], hash = a.hash;
+		a.addEventListener('click', function () {
+			remember(a.getAttribute('data-lang'));
+			a.href = home + window.location.search + (hash || window.location.hash);
+		});
+	});
+
+	/* Portuguese among the browser's languages, or a clock set to Brazil.
+	   The clock stands in for the location, so no address is looked up. */
+	function maybePortuguese() {
+		var spoken = navigator.languages || [navigator.language || ''], zone = '';
+		try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* old browser */ }
+		return spoken.some(function (l) { return /^pt\b/i.test(l); }) ||
+			/^Brazil\/|^America\/(Araguaina|Bahia|Belem|Boa_Vista|Campo_Grande|Cuiaba|Eirunepe|Fortaleza|Maceio|Manaus|Noronha|Porto_Acre|Porto_Velho|Recife|Rio_Branco|Santarem|Sao_Paulo)$/.test(zone);
+	}
+
+	var ask = document.getElementById('ask');
+	if (ask && !chosen() && maybePortuguese()) {
+		document.getElementById('ask-no').addEventListener('click', function () { ask.close(); });
+		ask.addEventListener('click', function (e) { if (e.target === ask) ask.close(); });
+		ask.addEventListener('close', function () { if (!chosen()) remember('en'); }); /* Esc counts as an answer too */
+		ask.showModal();
+	}
 
 	/* ---- The bar appears once the header's own switch is gone ---- */
 

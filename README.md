@@ -14,6 +14,36 @@ some data files created from templates where noted).
 - [Features](https://arkadianriver.github.io/arkadianriver.com/topics/user-guide/features.html)
 - [Authoring Guide](https://arkadianriver.github.io/arkadianriver.com/topics/user-guide/)
 
+## Editing the landing page (English and Portuguese)
+
+The page exists twice, `/` in English and `/pt/` in Brazilian Portuguese, built from
+the same layout. All the words live in `_data`, with both languages side by side:
+
+File | What it holds
+-----|--------------
+`text.yml` | Titles, buttons, the about text, the CV window and the language question
+`work.yml` | Project cards
+`fields.yml` | The seven fields and the opening each one shows
+`path.yml` | Roles, in the list and on the map
+`studies.yml`, `principles.yml`, `numbers.yml`, `testimonials.yml`, `cvs.yml` | The lists their names say
+`languages.yml` | The languages themselves
+
+Each item has an `en` and a `pt` block for its words. What does not change with the
+language (images, links, fields) is written once, below them:
+
+```yaml
+- en:
+    title: Potato Cat
+    date: 2015 to 2020
+  pt:
+    title: Potato Cat
+    date: 2015 a 2020
+  cover: potato-cat.jpg
+```
+
+An item with no `pt` block shows its English one on the Portuguese page. A text that has
+a colon followed by a space needs "quotes" around it.
+
 ## If you like it
 
 You can clone or fork this repo as a [theme](#theme-note) for your own blog.

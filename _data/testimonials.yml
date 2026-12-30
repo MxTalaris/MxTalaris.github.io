@@ -1,22 +1,39 @@
 # What people say, in the order the carousel shows it. Every field shows them all.
 # photo: file in /images/testimonials/
+# en / pt: the words, once per language (see README.md)
 
-- name: Rafael “Lontra” Rubim de Medeiros Teixeira
-  position: CEO at Myth Jeux, Belgium
+- en:
+    position: CEO at Myth Jeux, Belgium
+    feedback: Kevin has an outstanding track record of reliability and execution under complex conditions. Recently, when putting together the team for the Brazilian Unified Health System’s PROTICSUS program, Kevin was one of the very first researchers I invited. I knew from experience that they possessed the discipline required to deliver high-quality, complex outcomes.
+  pt:
+    position: CEO da Myth Jeux, Bélgica
+    feedback: Kevin tem um histórico excepcional de confiança e de entrega, mesmo em condições complexas. Recentemente, quando montei a equipe do PROTICSUS, programa do Sistema Único de Saúde, Kevin foi uma das primeiras pessoas que chamei para a pesquisa. Eu já sabia, por experiência, que Kevin tinha a disciplina necessária para entregar resultados complexos e de alta qualidade.
+  name: Rafael “Lontra” Rubim de Medeiros Teixeira
   photo: testimonial-lontra.jpg
-  feedback: Kevin has an outstanding track record of reliability and execution under complex conditions. Recently, when putting together the team for the Brazilian Unified Health System’s PROTICSUS program, Kevin was one of the very first researchers I invited. I knew from experience that they possessed the discipline required to deliver high-quality, complex outcomes.
 
-- name: Sam Geraldini
-  position: CEO and Creative Director at Morta Games, Brazil
+- en:
+    position: CEO and Creative Director at Morta Games, Brazil
+    feedback: "In the big picture, Kevin and I have worked together on multiple projects of equally diverse natures: fictional books, anthologies, tabletop games, digital games, guest lectures, workshops, crowdfunding campaigns, and much more. Due to this long-term professional partnership we have, one thing I can ensure that they will deliver, to the best of their abilities, is something that is truly one of a kind."
+  pt:
+    position: CEO e Diretora Criativa da Morta Games, Brasil
+    feedback: "Num geral, Kevin e eu já trabalhamos lado a lado em muitos projetos, dos mais diversos tipos: livros de ficção, antologias, jogos de mesa, jogos digitais, palestras, oficinas, campanhas de financiamento coletivo e muito mais. Depois de tanto tempo de parceria profissional, uma coisa eu posso garantir: Kevin vai dar o melhor de si para entregar algo realmente único."
+  name: Sam Geraldini
   photo: testimonial-sam.jpg
-  feedback: "In the big picture, Kevin and I have worked together on multiple projects of equally diverse natures: fictional books, anthologies, tabletop games, digital games, guest lectures, workshops, crowdfunding campaigns, and much more. Due to this long-term professional partnership we have, one thing I can ensure that they will deliver, to the best of their abilities, is something that is truly one of a kind."
 
-- name: Samya Campana
-  position: Judicial and Extrajudicial Financial Economic Expert
+- en:
+    position: Judicial and Extrajudicial Financial Economic Expert
+    feedback: I had the privilege of working with Kevin as our leader in the game design team. I highlight his competent short, medium and long-term vision for game design, which is so valuable for the work of an economy game designer, and his strong ability to point out the priorities at each moment. He has a keen eye for the qualities of each member of the team, making a point of creating and stimulating a space of creativity and dialogue, because he is open to new ideas, but knows exactly how to extract the best out of the team to deliver the best game experience to the public. Excellent paths for the game economy have been developed under his guidance, and I have deepened my vision about games. I recommend Kevin for leadership positions that require great technical responsibility and soft skills.
+  pt:
+    position: Perita Econômico-Financeira Judicial e Extrajudicial
+    feedback: Tive o privilégio de trabalhar com Kevin na liderança da nossa equipe de game design. Destaco sua visão competente de curto, médio e longo prazo, tão valiosa para quem cuida da economia de um jogo, e sua grande capacidade de apontar as prioridades de cada momento. Kevin tem um olhar atento para as qualidades de cada integrante da equipe e faz questão de criar e estimular um espaço de criatividade e diálogo, porque está sempre de portas abertas para novas ideias, mas sabe exatamente como tirar o melhor da equipe para oferecer ao público a melhor experiência de jogo. Sob sua orientação, encontramos ótimos caminhos para a economia do jogo, e eu aprofundei minha visão sobre jogos. Recomendo Kevin para cargos de liderança que exijam grande responsabilidade técnica e soft skills.
+  name: Samya Campana
   photo: testimonial-sammyah.jpg
-  feedback: I had the privilege of working with Kevin as our leader in the game design team. I highlight his competent short, medium and long-term vision for game design, which is so valuable for the work of an economy game designer, and his strong ability to point out the priorities at each moment. He has a keen eye for the qualities of each member of the team, making a point of creating and stimulating a space of creativity and dialogue, because he is open to new ideas, but knows exactly how to extract the best out of the team to deliver the best game experience to the public. Excellent paths for the game economy have been developed under his guidance, and I have deepened my vision about games. I recommend Kevin for leadership positions that require great technical responsibility and soft skills.
 
-- name: Mia Vanstraelen
-  position: Director of HR in IBM Brussels
+- en:
+    position: Director of HR in IBM Brussels
+    feedback: Kevin, it was such a pleasure to find you and the team in Marketing Brazil to develop and execute our project. I truly enjoyed your partnership, your knowledge in gaming and your drive to achieve, particularly in difficult parts of the project
+  pt:
+    position: Diretora de RH na IBM Bruxelas
+    feedback: Kevin, foi um enorme prazer encontrar você e a equipe de Marketing do Brasil para criar e tocar o nosso projeto. Gostei muito da sua parceria, do seu conhecimento sobre jogos e da sua garra para fazer acontecer, principalmente nas partes difíceis do projeto.
+  name: Mia Vanstraelen
   photo: testimonial-mia-vanstraelen.jpeg
-  feedback: Kevin, it was such a pleasure to find you and the team in Marketing Brazil to develop and execute our project. I truly enjoyed your partnership, your knowledge in gaming and your drive to achieve, particularly in difficult parts of the project

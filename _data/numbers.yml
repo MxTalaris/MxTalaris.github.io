@@ -1,22 +1,46 @@
 # The number cells under "Who I am". fields: keys from fields.yml.
 # since: the day the value was true. The page adds one for every day after it.
+# en / pt: the words, once per language (see README.md)
 
-- value: 10+
-  label: tabletop titles released, including 4 crowdfundings
+- en:
+    label: tabletop titles released, including 4 crowdfundings
+  pt:
+    label: jogos de mesa lançados, 4 por financiamento coletivo
+  value: 10+
   fields: [play]
-- value: 150+
-  label: digital culture projects evaluated
+
+- en:
+    label: digital culture projects evaluated
+  pt:
+    label: projetos de cultura digital avaliados
+  value: 150+
   fields: [culture, research]
-- value: "9"
-  label: years enabling digital production at IBM
+
+- en:
+    label: years enabling digital production at IBM
+  pt:
+    label: anos fazendo a produção digital acontecer na IBM
+  value: "9"
   fields: [production]
-- value: 50+
-  label: guest lectures as IBM’s academic ambassador lead
+
+- en:
+    label: guest lectures as IBM’s academic ambassador lead
+  pt:
+    label: palestras à frente dos embaixadores acadêmicos da IBM
+  value: 50+
   fields: [learning]
-- value: "8"
-  label: participations in books, 2 fully authored
+
+- en:
+    label: participations in books, 2 fully authored
+  pt:
+    label: participações em livros, 2 de autoria própria
+  value: "8"
   fields: [writing]
-- value: "1653"
-  label: largest Duolingo streak
+
+- en:
+    label: largest Duolingo streak
+  pt:
+    label: maior ofensiva no Duolingo
+  value: "1653"
   fields: [learning]
   since: "2026-12-29"
