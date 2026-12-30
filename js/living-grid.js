@@ -62,6 +62,7 @@
 		status.textContent = field ? describe(field) : everything;
 		result.textContent = field ? 'See ' + status.textContent.split(',')[0].replace(/\.$/, '') : all;
 		var chip = bar.querySelector('.chip[aria-pressed="true"]'), row = bar.querySelector('.chips');
+		turn(0, 'instant');
 		if (chip) row.scrollLeft = chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2;
 	}
 
@@ -105,6 +106,58 @@
 		var next = $$('.card', grid)[7];
 		grid.classList.remove('short');
 		if (next) { next.setAttribute('tabindex', '-1'); next.focus({ preventScroll: true }); }
+	});
+
+	/* ---- Testimonials ---- */
+
+	var track = document.querySelector('.track');
+	var quotes = $$('figure', track), dots = $$('.dots i');
+	var prev = document.getElementById('quote-prev'), next = document.getElementById('quote-next');
+	var at = 0;
+
+	function shown() { return quotes.filter(function (q) { return !q.hidden; }); }
+
+	/* Match the buttons, the dots and (on a phone) the height to what is on screen. */
+	function settle() {
+		var box = track.getBoundingClientRect(), open = shown();
+		if (!open.length || !box.width) return;
+		var seen = open.filter(function (q) {
+			var r = q.getBoundingClientRect();
+			return Math.min(r.right, box.right) - Math.max(r.left, box.left) > r.width * 0.6;
+		});
+		if (seen.length) at = open.indexOf(seen[0]);
+		quotes.forEach(function (q, i) {
+			dots[i].hidden = q.hidden;
+			dots[i].classList.toggle('on', seen.indexOf(q) > -1);
+		});
+		prev.parentNode.hidden = track.scrollWidth <= track.clientWidth + 2;
+		prev.disabled = track.scrollLeft < 2;
+		next.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 2;
+		var single = open[at].offsetWidth > track.clientWidth - 2 && open.length > 1;
+		track.style.height = single ? open[at].offsetHeight + 'px' : '';
+	}
+
+	function turn(to, how) {
+		var open = shown();
+		if (!open.length) return;
+		to = Math.max(0, Math.min(open.length - 1, to));
+		track.scrollTo({ left: open[to].offsetLeft - open[0].offsetLeft, behavior: how || (calm.matches ? 'instant' : 'smooth') });
+		settle();
+	}
+
+	prev.addEventListener('click', function () { turn(at - 1); });
+	next.addEventListener('click', function () { turn(at + 1); });
+	track.addEventListener('scroll', settle, { passive: true });
+	window.addEventListener('resize', settle);
+	if (document.fonts) document.fonts.ready.then(settle);
+	settle();
+
+	/* ---- Numbers that grow by one every day (days turn over at midnight in Brazil) ---- */
+
+	$$('[data-since]').forEach(function (el) {
+		var today = Math.floor((Date.now() - 3 * 36e5) / 864e5);
+		var days = today - Date.parse(el.getAttribute('data-since') + 'T00:00:00Z') / 864e5;
+		if (days > 0) el.textContent = +el.textContent + days;
 	});
 
 	/* ---- CV window ---- */

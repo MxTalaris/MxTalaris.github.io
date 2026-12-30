@@ -18,7 +18,7 @@
         <a class="brand" href="{{ site.baseurl }}/"><svg class="icon" viewBox="-86.6 -100 173.2 200" aria-hidden="true"><use href="#mark" x="-86.6" y="-100" width="173.2" height="200"/></svg><span>{{ site.title }}</span></a>
         <ul class="links">
           <li><a class="lnk" href="#work">Work</a></li>
-          <li><a class="lnk" href="#fields">Fields</a></li>
+          {% if site.landing.show_fields %}<li><a class="lnk" href="#fields">Fields</a></li>{% endif %}
           <li><a class="lnk" href="#about">About</a></li>
           <li><a class="lnk" href="#path">Path</a></li>
           <li><a class="lnk" href="#contact">Contact</a></li>
@@ -64,7 +64,7 @@
                 </div>
                 {% include grid/tags.html fields=item.fields %}
               </div>
-              <div class="cover"><img src="{{ "/images/work/" | append: item.cover | prepend: site.baseurl }}" alt="" /></div>
+              <div class="cover{% if item.fit %} {{ item.fit }}{% endif %}"><img src="{{ "/images/work/" | append: item.cover | prepend: site.baseurl }}" alt="{{ item.alt | escape }}" /></div>
             </div>{%
               else %}
             {% include grid/card.html item=item %}{%
@@ -75,7 +75,7 @@
         </div>
       </section>
 
-      {% include grid/join.html from="cloud" to="leaf" %}
+      {% if site.landing.show_fields %}{% include grid/join.html from="cloud" to="leaf" %}
 
       <section id="fields" class="leaf">
         <div class="inner">
@@ -100,6 +100,7 @@
       </section>
 
       {% include grid/join.html from="leaf" to="deep" %}
+      {% else %}{% include grid/join.html from="cloud" to="deep" %}{% endif %}
 
       <section id="about" class="deep">
         <div class="inner">
@@ -109,7 +110,10 @@
               <p class="lead">{{ site.landing.about }}</p>
               <p>{{ site.landing.facts }}</p>
             </div>
-            <p class="h3">{{ site.landing.compass }}</p>
+            <div class="creed">
+              <p class="h3">{{ site.landing.compass }}</p>
+              <p class="lead">{{ site.landing.creed }}</p>
+            </div>
           </div>
 
           <ul class="principles">{% for item in site.data.principles %}
@@ -119,8 +123,8 @@
             </li>{% endfor %}
           </ul>
 
-          <ul class="numbers" data-group>{% for field in site.data.fields %}{% if field.number %}
-            <li data-fields="{{ field.key }}"><strong>{{ field.number }}</strong><span>{{ field.number_label }}</span></li>{% endif %}{% endfor %}
+          <ul class="numbers" data-group>{% for item in site.data.numbers %}
+            <li data-fields="{{ item.fields | join: ' ' }}"><strong{% if item.since %} data-since="{{ item.since }}"{% endif %}>{{ item.value }}</strong><span>{{ item.label }}</span></li>{% endfor %}
           </ul>
 
           <div class="studies" data-group>
@@ -163,12 +167,19 @@
             <p class="empty" hidden>No job title for this one yet. It lives in the studies and the books above.</p>
           </div>
 
-          <div class="quotes" data-group>
-            <h3 class="h3">Don’t trust me, ask them!</h3>
-            <div>{% for person in site.testimonials %}
-              <figure data-fields="{{ person[1].fields | join: ' ' }}">
-                <blockquote>{{ person[1].feedback }}</blockquote>
-                <figcaption><img src="{{ site.baseurl }}/images/{{ person[0] }}.jpeg" alt="" loading="lazy" /><span><strong>{{ person[1].name }}</strong><br />{{ person[1].position }}</span></figcaption>
+          <div class="quotes" id="quotes" data-group>
+            <div class="quotes-head">
+              <h3 class="h3" id="quotes-title">Don’t trust me, ask them!</h3>
+              <div class="turn needs-js">
+                <button type="button" id="quote-prev" aria-label="Previous testimonial"><svg viewBox="-86.6 -100 173.2 200" aria-hidden="true"><path d="M0 -100L86.6 -50V50L0 100L-86.6 50V-50Z"/><path class="x" d="M14 -34L-20 0L14 34"/></svg></button>
+                <span class="dots" aria-hidden="true">{% for person in site.data.testimonials %}<i></i>{% endfor %}</span>
+                <button type="button" id="quote-next" aria-label="Next testimonial"><svg viewBox="-86.6 -100 173.2 200" aria-hidden="true"><path d="M0 -100L86.6 -50V50L0 100L-86.6 50V-50Z"/><path class="x" d="M-14 -34L20 0L-14 34"/></svg></button>
+              </div>
+            </div>
+            <div class="track" tabindex="0" role="region" aria-labelledby="quotes-title">{% for person in site.data.testimonials %}
+              <figure data-fields="{{ person.fields | join: ' ' }}">
+                {% assign letters = person.feedback | size %}<blockquote{% if letters < 500 %} class="brief"{% endif %}>{{ person.feedback }}</blockquote>
+                <figcaption><img src="{{ "/images/testimonials/" | append: person.photo | prepend: site.baseurl }}" width="72" height="83" alt="" loading="lazy" /><span><strong>{{ person.name }}</strong><br />{{ person.position }}</span></figcaption>
               </figure>{% endfor %}
             </div>
           </div>

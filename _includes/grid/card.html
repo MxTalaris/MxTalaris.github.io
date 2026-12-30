@@ -1,5 +1,5 @@
-{% assign item = include.item %}{% if item.url %}{% assign tag = "a" %}{% else %}{% assign tag = "div" %}{% endif %}<{{ tag }} class="card{% if item.wide %} wide{% endif %}"{% if item.url %} href="{{ item.url }}" target="_blank" rel="noopener"{% endif %} data-fields="{{ item.fields | join: ' ' }}">
-  <div class="cover {{ item.ground | default: 'sky' }}{% if item.fit %} {{ item.fit }}{% endif %}"><img src="{{ "/images/work/" | append: item.cover | prepend: site.baseurl }}" alt="{{ item.alt | escape }}" loading="lazy" /></div>
+{% assign item = include.item %}{% if item.url %}{% assign tag = "a" %}{% else %}{% assign tag = "div" %}{% endif %}<{{ tag }} class="card{% if item.wide %} wide{% endif %}{% if item.wide == "large" %} large{% endif %}"{% if item.url %} href="{{ item.url }}" target="_blank" rel="noopener"{% endif %} data-fields="{{ item.fields | join: ' ' }}">
+  <div class="cover {{ item.ground | default: 'sky' }}{% if item.fit %} {{ item.fit }}{% endif %}"><img src="{{ "/images/work/" | append: item.cover | prepend: site.baseurl }}" alt="{{ item.alt | escape }}"{% if item.focus %} style="object-position: {{ item.focus }}"{% endif %} loading="lazy" /></div>
   <div class="card-text">
     <p class="label{% if item.live %} live{% endif %}">{{ item.date }}</p>
     <h3>{{ item.title }}</h3>

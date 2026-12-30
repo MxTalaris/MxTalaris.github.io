@@ -4,16 +4,16 @@
   <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
   <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}" />
   <!--[if lte IE 8]><script src="{{ "/js/ie/html5shiv.js" | prepend: site.baseurl }}"></script><![endif]-->
-  <link rel="shortcut icon" href="{{ "/images/favicon.ico" | prepend: site.baseurl }}" type="image/x-icon" />
-  <link rel="icon" href="{{ "/images/favicon.ico" | prepend: site.baseurl }}" type="image/x-icon" />
+  <link rel="icon" href="{{ "/images/favicon.ico?v=2027" | prepend: site.baseurl }}" sizes="48x48" />
+  <link rel="icon" href="{{ "/images/grid/mark.svg" | prepend: site.baseurl }}" type="image/svg+xml" sizes="any" />
+  <link rel="apple-touch-icon" href="{{ "/images/touch-icon.png" | prepend: site.baseurl }}" />
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}" />
-  {% if page.layout == 'landing' %}<link rel="icon" href="{{ "/images/grid/mark.svg" | prepend: site.baseurl }}" type="image/svg+xml" />
-  <meta name="theme-color" content="#0B57F0" />
+  {% if page.layout == 'landing' %}<meta name="theme-color" content="#0B57F0" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="{{ site.title | escape }}" />
   <meta property="og:description" content="{{ site.description | escape }}" />
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/" />
-  <meta property="og:image" content="{{ "/images/kevin-talarico.jpg" | prepend: site.baseurl | prepend: site.url }}" />
+  <meta property="og:image" content="{{ "/images/kevin-2027.jpg" | prepend: site.baseurl | prepend: site.url }}" />
   <script>document.documentElement.className = 'js';</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

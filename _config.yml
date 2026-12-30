@@ -25,13 +25,15 @@ baseurl: "" # the subpath of your site, e.g. /blog
             # besides this blog.
 lang: en-us # used in HTML lang attributes
 
-# on landing page (the lists it shows live in _data: work, fields, path, studies, principles, cvs)
+# on landing page (the lists it shows live in _data: work, fields, path, studies, principles, numbers, testimonials, cvs)
 landing:
+  show_fields: false # true brings the Fields section and its menu link back
   headline: I lead meaning and creativity into brand new experiences
   lead: Multi-disciplinary creative and people leader in Brazil.
-  belief: We should be growing a future together
+  belief: Who I am and what I believe
   about: "I have worn many hats: nearly nine years of corporate production, four crowdfunded games, activity kits that teach AI to children, two books of my own. What holds them together is mixing disciplines until something new appears."
   compass: I want the solarpunk future, and I want it sooner. So I push technology forward in the direction of care, play and living things.
+  creed: "Here's what else I believe:"
   facts: They/them. Portuguese and English at C2, French and Spanish at B1.
   cv_intro: If only that was this easy. Having multiple technical and artistic backgrounds makes it really hard to create a "one size fits all" curriculum. So feel free to select whichever suits better what you're looking for
   cv_note: All CVs are ATS optimized, made with Summa Vitae, a CV manager developed by yours truly. You can always ask for a _human first_ copy of the files by [e-mailing me](mailto:kevintalarico@hotmail.com){:target="_blank" rel="noopener"}
@@ -79,20 +81,6 @@ social:
   #forumbee:
   #tripadvisor:
   #amazon:
-
-# - important peers who gave interesting feedback (fields: keys from _data/fields.yml)
-testimonials:
-  mia-vanstraelen:
-    name: Mia Vanstraelen
-    position: Director of HR in IBM Brussels
-    fields: [play, production]
-    feedback: Kevin, it was such a pleasure to find you and the team in Marketing Brazil to develop and execute our project. I truly enjoyed your partnership, your knowledge in gaming and your drive to achieve, particularly in difficult parts of the project
-  steve:
-    name: Estevão Campos
-    position: Global Innovation Leader in IBM's iDEA Lab
-    fields: [play, production]
-    feedback: There are few individuals capable of reinventing the way we think about business and, ever since you've raised the question "What about gamification?" to our executives, you've been proving, more and more, to everyone in IBM and our team how right you were.
-  
 
 # if you use this repo's `ruby compose.rb` script to initiate new posts, put the
 # command to invoke your editor here. (I didn't spend time dealing with spaces

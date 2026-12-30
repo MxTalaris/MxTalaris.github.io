@@ -38,7 +38,7 @@ preview how your site looks and functions, and properly view the theme's User Gu
 
    Image | Description
    ------|------------
-   **`banner.jpg`** | The main large image on the front page
+   **`headshots/banner.jpg`** | The main large image on the front page
    **`pic01.jpg`** | The topics image
    **`pic02.jpg`** | The works image
 

@@ -1,0 +1,22 @@
+# The number cells under "Who I am". fields: keys from fields.yml.
+# since: the day the value was true. The page adds one for every day after it.
+
+- value: 10+
+  label: tabletop titles released, including 4 crowdfundings
+  fields: [play]
+- value: 150+
+  label: digital culture projects evaluated
+  fields: [culture, research]
+- value: "9"
+  label: years enabling digital production at IBM
+  fields: [production]
+- value: 50+
+  label: guest lectures as IBM’s academic ambassador lead
+  fields: [learning]
+- value: "8"
+  label: participations in books, 2 fully authored
+  fields: [writing]
+- value: "1653"
+  label: largest Duolingo streak
+  fields: [learning]
+  since: "2026-12-29"

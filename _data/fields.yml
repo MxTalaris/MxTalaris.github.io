@@ -1,11 +1,10 @@
-# The seven fields. Every item in work.yml, path.yml and studies.yml (and the
-# testimonials in _config.yml) lists one or more of these keys under `fields`;
+# The seven fields. Every item in work, path, studies, numbers and
+# testimonials.yml lists one or more of these keys under `fields`;
 # that list is what the filter on the landing page reads.
 #
 # headline   what the page opens with when this field is selected,
 # lead       and the line under it (for "Everything", see landing in _config.yml)
 # x / y      place of the cell in the flower drawing
-# number     the figure shown in the number cells (leave out for none)
 
 - key: play
   headline: I help people translate what matters into play
@@ -13,8 +12,6 @@
   name: Play
   about: Game design, gamification
   text: Ten tabletop games at Potato Cat, web games and escape rooms at IBM, and now gamification for public health.
-  number: "4"
-  number_label: crowdfunded tabletop games
   x: 91.8
   y: -159
 - key: culture
@@ -23,8 +20,6 @@
   name: Culture
   about: Exhibitions, public arts funding
   text: A Christmas museum co-founded in Natal, and 50+ public arts proposals evaluated each semester.
-  number: "50+"
-  number_label: proposals judged each semester
   x: 183.6
   y: 0
 - key: production
@@ -33,8 +28,6 @@
   name: Production
   about: Project and executive production
   text: Nearly nine years at IBM, leading teams from first idea to opening day.
-  number: "9"
-  number_label: years producing at IBM
   x: 91.8
   y: 159
 - key: learning
@@ -43,8 +36,6 @@
   name: Learning
   about: Pedagogy, AI education
   text: A degree in pedagogy, AI made playable for children, and exams rebuilt as boss battles.
-  number: "4"
-  number_label: ways to learn AI in a single kit
   x: -91.8
   y: 159
 - key: research
@@ -53,8 +44,6 @@
   name: Research
   about: UX research
   text: Insights from 130+ marketing colleagues at IBM Brazil, turned into campaigns made for them.
-  number: "130"
-  number_label: colleagues researched at IBM
   x: -183.6
   y: 0
 - key: writing
@@ -63,8 +52,6 @@
   name: Writing
   about: Books, narratives
   text: Two books of my own, a part in four collective titles, and the stories inside the games and exhibitions.
-  number: "2"
-  number_label: books of my own, plus 4 shared
   x: -91.8
   y: -159
 - key: psyche

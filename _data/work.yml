@@ -1,10 +1,13 @@
 # Work, in the order it appears. The first item is the feature.
 #
 # fields   keys from fields.yml, most important first
-# cover    file in /images/work/ (a photo, or one of the drawn cover-*.svg)
-# fit      "book" shows a whole book cover instead of filling the frame
+# cover    file in /images/work/ 
+# fit      "book" shows a whole book cover instead of filling the frame,
+#          "whole" does the same for a slide or screenshot
+# focus    the part of the image to keep when it is cropped, such as top
 # ground   sky, leaf or deep: the color behind the cover
-# wide     true takes two columns on larger screens
+# wide     true takes two columns on larger screens,
+#          large only where four columns fit (it keeps the grid free of holes)
 # live     true turns the date green. Green means live now.
 # url      optional; without it the card is not a link
 
@@ -13,7 +16,9 @@
   live: true
   text: Games, simulations and gamified training for Brazil’s Unified Health System (SUS), as Gamification Supervisor in its technology and innovation program, PROTICSUS.
   fields: [play, research, learning]
-  cover: cover-feature.svg
+  cover: se-liga.jpg
+  alt: "The SE LIGA portal on a laptop, and two of its health games on phones: Fato ou Fake and a penalty shoot-out"
+  fit: whole
 
 - title: Latin America’s first Christmas museum
   date: 2025 to 2026
@@ -54,8 +59,8 @@
   live: true
   text: A curriculum manager for people with more than one profession. It wrote my own CV.
   fields: [production, writing]
-  cover: cover-summa.svg
-  ground: leaf
+  cover: summa-vitae.jpg
+  alt: "The Summa Vitae studio, with one base CV above cards for each tailored version"
   url: https://mxtalaris.github.io/summa-vitae/
 
 - title: IBM interactive AI
@@ -87,8 +92,9 @@
   date: At IBM
   text: Six challenges, one for each marketing team, and ninety minutes on the clock. One puzzle needed 3D glasses.
   fields: [play, production]
-  cover: cover-play.svg
-  ground: deep
+  cover: escape-room.jpg
+  alt: "Collage of teams sorting cards, stacking giant building blocks and wearing 3D glasses to solve puzzles"
+  wide: true
   url: https://www.linkedin.com/pulse/making-escape-room-130-people-kevin-talarico-uykjf
 
 - title: Four shared books
@@ -103,8 +109,10 @@
   date: At IBM
   text: Captain Cloud, The Developers’ Journey, and a diversity timeline with hidden narration for people who use screen readers.
   fields: [play, learning]
-  cover: cover-play.svg
-  ground: sky
+  cover: captain-cloud.jpg
+  alt: "Captain Cloud: the title screen, a match-three battle against a robot, and visitors playing it on a large touch screen"
+  wide: large
+  focus: top
   url: https://www.behance.net/gallery/245719047/Web-Based-Games
 
 - title: A museum instead of slides
@@ -119,29 +127,33 @@
   date: 2022 to 2025
   text: Evaluating 50+ proposals a semester for Espírito Santo, and presiding over the board.
   fields: [culture, research]
-  cover: cover-funding.svg
-  ground: sky
+  cover: funding.jpg
+  alt: "Six games approved for funding in 2025, among them Infinitevania, Zacimba and Spear Girl"
 
 - title: Boss battles, not exams
   date: Teaching
-  text: I turned the final exam into a fight with a boss. A student’s grade was the HP they had left at the end.
+  text: I turned the final exam into a fight with a boss. A student’s grade was the HP they had left at the end. Slide art by SlitherinSuccotash.
   fields: [learning, play]
-  cover: cover-learning.svg
-  ground: sky
+  cover: boss-battle.jpg
+  alt: "A slide titled Batalha de Chefão, with the rules of the fight around a fortune teller holding a skull card"
+  wide: large
+  fit: whole
+  ground: deep
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
 
 - title: Mesclaverso
   date: "2024"
   text: I mentored university students who built a digital twin of their common space in Unreal Engine. It won one of the university’s awards.
   fields: [learning, production]
-  cover: cover-production.svg
-  ground: sky
+  cover: mesclaverso.jpg
+  alt: "Two people presenting Mesclaverso, its avatars on a screen, and the common space rebuilt in 3D"
+  wide: large
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
 
 - title: Design your own career
   date: At IBM
   text: Self-assessment exercises that help people understand where they are and where to put their effort next.
   fields: [psyche, learning, research]
-  cover: cover-psyche.svg
-  ground: deep
+  cover: career.jpg
+  alt: "Eight worksheets on one board, among them an empathy map, hopes and fears, and stages of mastery"
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
