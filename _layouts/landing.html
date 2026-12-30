@@ -58,13 +58,22 @@ assign show_all = text.show_all[lang] | replace: "{n}", total %}
         <div class="inner">
           <div class="section-head">
             <h2 class="h2">{{ text.nav_work[lang] }}</h2>
-            <p id="status" aria-live="polite">{{ text.status_all[lang] }}</p>
+            <div class="work-tools">
+              <p id="status" aria-live="polite">{{ text.status_all[lang] }}</p>
+              <p class="order needs-js"><label for="order">{{ text.order[lang] }}</label>
+                <select id="order">
+                  <option value="cool">{{ text.order_cool[lang] }}</option>
+                  <option value="recent">{{ text.order_recent[lang] }}</option>
+                  <option value="kpi">{{ text.order_kpi[lang] }}</option>
+                </select>
+              </p>
+            </div>
           </div>
           <div class="work short" id="work-grid">{%
             for item in site.data.work %}{%
               assign t = item[lang] | default: item.en %}{%
               if forloop.first %}
-            <div class="card feature" data-fields="{{ item.fields | join: ' ' }}">
+            <div class="card feature" data-fields="{{ item.fields | join: ' ' }}" data-kpi="{{ item.kpi }}" data-when="{{ item.when }}">
               <div class="feature-text">
                 <p class="label">{{ t.date }}</p>
                 <div>
@@ -139,7 +148,12 @@ assign show_all = text.show_all[lang] | replace: "{n}", total %}
           <div class="studies" data-group>
             <h3 class="h4">{{ text.studies[lang] }}</h3>
             <ul>{% for item in site.data.studies %}{% assign t = item[lang] | default: item.en %}
-              <li data-fields="{{ item.fields | join: ' ' }}"><h4>{{ t.title }}</h4><p>{{ t.place }}</p></li>{% endfor %}
+              <li data-fields="{{ item.fields | join: ' ' }}">
+                <details name="studies">
+                  <summary><h4>{{ t.title }}</h4><p>{{ t.place }}{% if item.badge %} <span class="badge">· {{ text.badge[lang] }}</span>{% endif %}</p></summary>
+                  <p>{{ t.about }}</p>
+                </details>
+              </li>{% endfor %}
             </ul>
           </div>
         </div>

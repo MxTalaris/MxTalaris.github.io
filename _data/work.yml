@@ -1,4 +1,5 @@
-# Work, in the order it appears. The first item is the feature.
+# Work. The order here is the "coolest" one, which the page opens with.
+# The first item is the feature, so it should lead the other orders too.
 #
 # en / pt  the words, once per language (see README.md)
 # fields   keys from fields.yml, most important first
@@ -11,21 +12,26 @@
 #          large only where four columns fit (it keeps the grid free of holes)
 # live     true turns the date green. Green means live now.
 # url      optional; without it the card is not a link
+# kpi      place in the "better KPIs" order, 1 is the best
+# when     "year" or "year-month" it ended (or began, if it is live), for the
+#          "most recent" order. Without it, the item goes last there.
 
 - en:
     title: Play for public health
-    date: Live now, since September 2026
+    date: Work in progress, since September 2026
     text: Games, simulations and gamified training for Brazil’s Unified Health System (SUS), as Gamification Supervisor in its technology and innovation program, PROTICSUS.
     alt: "The SE LIGA portal on a laptop, and two of its health games on phones: Fato ou Fake and a penalty shoot-out"
   pt:
     title: Jogos a favor da saúde pública
-    date: No ar desde setembro de 2026
+    date: Em desenvolvimento desde setembro de 2026
     text: Jogos, simulações e treinamentos gamificados para o Sistema Único de Saúde (SUS). Atuo na supervisão de gamificação do PROTICSUS, seu programa de tecnologia e inovação.
     alt: "O portal SE LIGA em um notebook e dois de seus jogos de saúde em celulares: Fato ou Fake e uma disputa de pênaltis"
   live: true
   fields: [play, research, learning]
   cover: se-liga.jpg
   fit: whole
+  kpi: 1
+  when: "2026-09"
 
 - en:
     title: Latin America’s first Christmas museum
@@ -40,6 +46,8 @@
   fields: [culture, production, play, writing]
   wide: true
   cover: museum.jpg
+  kpi: 11
+  when: "2026-06"
 
 - en:
     title: EDUCA, AI
@@ -55,35 +63,8 @@
   wide: true
   cover: educa.jpg
   url: https://www.behance.net/gallery/246001277/EDUCA-AI-Activity-Kit
-
-- en:
-    title: New Eden Project
-    date: "2018"
-    text: A crowdfunded card game about designing the city of the future. Shape, color and icons work together so more people can play.
-    alt: The New Eden Project box, a futuristic city full of trees, beside its cards
-  pt:
-    title: New Eden Project
-    date: "2018"
-    text: Um jogo de cartas sobre projetar a cidade do futuro, lançado por financiamento coletivo. Forma, cor e ícones se complementam para que mais gente possa jogar.
-    alt: A caixa do New Eden Project, uma cidade futurista cheia de árvores, ao lado de suas cartas
-  fields: [play, production]
-  cover: new-eden.jpg
-  url: https://www.behance.net/gallery/245569503/New-Eden-Project
-
-- en:
-    title: Potato Cat
-    date: 2015 to 2020
-    text: Ten tabletop games from a studio I co-founded, four of them crowdfunded. Café Express won a Game of the Year award.
-    alt: Boxes and cards from Potato Cat games, with Café Express and Sereias in front
-  pt:
-    title: Potato Cat
-    date: 2015 a 2020
-    text: Dez jogos de mesa do estúdio que ajudei a fundar, quatro deles lançados por financiamento coletivo. Café Express levou um prêmio de Jogo do Ano.
-    alt: Caixas e cartas dos jogos da Potato Cat, com Café Express e Sereias na frente
-  fields: [play, production]
-  wide: true
-  cover: potato-cat.jpg
-  url: https://www.behance.net/gallery/245621497/Other-Tabletop-Games
+  kpi: 6
+  when: "2022"
 
 - en:
     title: Summa Vitae
@@ -99,121 +80,8 @@
   fields: [production, writing]
   cover: summa-vitae.jpg
   url: https://mxtalaris.github.io/summa-vitae/
-
-- en:
-    title: IBM interactive AI
-    date: 2016 to 2025
-    text: Metrics adoption across 10+ immersive activations rose from 3% to 100%. Setup fell from over a month to 3 days.
-    alt: An IBM event hall with large screens under a vaulted ceiling
-  pt:
-    title: IA interativa na IBM
-    date: 2016 a 2025
-    text: O uso de métricas em mais de 10 ativações imersivas saltou de 3% para 100%. A montagem, que levava mais de um mês, passou a levar 3 dias.
-    alt: Um salão de eventos da IBM com telões sob um teto abobadado
-  fields: [production, research]
-  cover: ibm-activation.jpg
-
-- en:
-    title: "VOID: an essay on existence"
-    date: Book
-    text: Speculative science fiction that meets existential crisis by inventing whole universes.
-    alt: "Cover of VOID: a ball of blue yarn floating in space"
-  pt:
-    title: "VOID: um ensaio sobre a existência"
-    date: Livro
-    text: Ficção científica especulativa que encara a crise existencial inventando universos inteiros.
-    alt: "Capa de VOID: um novelo de lã azul flutuando no espaço"
-  fields: [writing, psyche]
-  cover: book-void.jpg
-  fit: book
-  ground: sky
-
-- en:
-    title: Hello, My Name Is Poly
-    date: Book
-    text: Olá, Eu Me Chamo Poly is a philosophical first step into relational ethics and non-monogamy.
-    alt: "Cover of Olá, Eu Me Chamo Poly: a pink crowd under a sky of hearts"
-  pt:
-    title: Olá, Eu Me Chamo Poly
-    date: Livro
-    text: Uma porta de entrada filosófica para a ética relacional e a não monogamia.
-    alt: "Capa de Olá, Eu Me Chamo Poly: uma multidão cor-de-rosa sob um céu de corações"
-  fields: [writing, psyche]
-  cover: book-poly.jpg
-  fit: book
-  ground: deep
-
-- en:
-    title: An escape room for 130 people
-    date: At IBM
-    text: Six challenges, one for each marketing team, and ninety minutes on the clock. One puzzle needed 3D glasses.
-    alt: "Collage of teams sorting cards, stacking giant building blocks and wearing 3D glasses to solve puzzles"
-  pt:
-    title: Um escape room para 130 pessoas
-    date: Na IBM
-    text: Seis desafios, um para cada equipe de marketing, e noventa minutos no relógio. Um dos enigmas só se resolvia com óculos 3D.
-    alt: Colagem de equipes separando cartas, empilhando blocos gigantes e usando óculos 3D para resolver enigmas
-  fields: [play, production]
-  cover: escape-room.jpg
-  wide: true
-  url: https://www.linkedin.com/pulse/making-escape-room-130-people-kevin-talarico-uykjf
-
-- en:
-    title: Four shared books
-    date: Anthologies
-    text: "Short fiction in Sabbath, Bloody Sabbath; Inside of Us; Phantasia; and Café Express: Stories of the Wild West."
-    alt: Covers of the four anthologies side by side
-  pt:
-    title: Quatro livros a várias mãos
-    date: Antologias
-    text: "Contos em Sabbath, Bloody Sabbath; Por Dentro de Nós; Phantasia; e Café Express: Histórias do Velho Oeste."
-    alt: Capas das quatro antologias, lado a lado
-  fields: [writing]
-  wide: true
-  cover: anthologies.jpg
-
-- en:
-    title: Web games that teach
-    date: At IBM
-    text: Captain Cloud, The Developers’ Journey, and a diversity timeline with hidden narration for people who use screen readers.
-    alt: "Captain Cloud: the title screen, a match-three battle against a robot, and visitors playing it on a large touch screen"
-  pt:
-    title: Jogos web que ensinam
-    date: Na IBM
-    text: Captain Cloud, The Developers’ Journey e uma linha do tempo da diversidade com uma narração escondida, feita para quem usa leitor de tela.
-    alt: "Captain Cloud: a tela de título, uma batalha de combinar três contra um robô e visitantes jogando em uma grande tela sensível ao toque"
-  fields: [play, learning]
-  cover: captain-cloud.jpg
-  wide: large
-  focus: top
-  url: https://www.behance.net/gallery/245719047/Web-Based-Games
-
-- en:
-    title: A museum instead of slides
-    date: At IBM
-    text: Teams hung their real projects in a 3D gallery and walked everyone through it, so the all-hands stopped being a slideshow.
-    alt: A dark virtual gallery with a framed picture of a green, futuristic city
-  pt:
-    title: Um museu em vez de slides
-    date: Na IBM
-    text: As equipes penduraram seus projetos reais em uma galeria 3D e levaram todo mundo para um passeio. Assim, a reunião geral deixou de ser mais uma apresentação de slides.
-    alt: Uma galeria virtual escura com o quadro de uma cidade verde e futurista
-  fields: [culture, production]
-  cover: ibm-gallery.jpg
-  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
-
-- en:
-    title: Funding culture
-    date: 2022 to 2025
-    text: Evaluating 50+ proposals a semester for Espírito Santo, and presiding over the board.
-    alt: "Six games approved for funding in 2025, among them Infinitevania, Zacimba and Spear Girl"
-  pt:
-    title: Fomento à cultura
-    date: 2022 a 2025
-    text: Mais de 50 propostas avaliadas por semestre para o Espírito Santo, além da presidência da banca.
-    alt: Seis jogos com financiamento aprovado em 2025, entre eles Infinitevania, Zacimba e Spear Girl
-  fields: [culture, research]
-  cover: funding.jpg
+  kpi: 12
+  when: "2026-07"
 
 - en:
     title: Boss battles, not exams
@@ -231,6 +99,155 @@
   fit: whole
   ground: deep
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+  kpi: 9
+  when: "2019"
+
+- en:
+    title: Funding culture
+    date: 2022 to 2025
+    text: Evaluating 50+ proposals a semester for Espírito Santo, and presiding over the board.
+    alt: "Six games approved for funding in 2025, among them Infinitevania, Zacimba and Spear Girl"
+  pt:
+    title: Fomento à cultura
+    date: 2022 a 2025
+    text: Mais de 50 propostas avaliadas por semestre para o Espírito Santo, além da presidência da banca.
+    alt: Seis jogos com financiamento aprovado em 2025, entre eles Infinitevania, Zacimba e Spear Girl
+  fields: [culture, research]
+  cover: funding.jpg
+  kpi: 4
+  when: "2025-07"
+
+- en:
+    title: IBM interactive AI
+    date: 2016 to 2025
+    text: Metrics adoption across 10+ immersive activations rose from 3% to 100%. Setup fell from over a month to 3 days.
+    alt: An IBM event hall with large screens under a vaulted ceiling
+  pt:
+    title: IA interativa na IBM
+    date: 2016 a 2025
+    text: O uso de métricas em mais de 10 ativações imersivas saltou de 3% para 100%. A montagem, que levava mais de um mês, passou a levar 3 dias.
+    alt: Um salão de eventos da IBM com telões sob um teto abobadado
+  fields: [production, research]
+  cover: ibm-activation.jpg
+  kpi: 2
+  when: "2025-03"
+
+- en:
+    title: Design your own career
+    date: At IBM, 2023
+    text: Self-assessment exercises that help people understand where they are and where to put their effort next.
+    alt: "Eight worksheets on one board, among them an empathy map, hopes and fears, and stages of mastery"
+  pt:
+    title: Desenhe sua própria carreira
+    date: Na IBM, 2023
+    text: Exercícios de autoavaliação que ajudam as pessoas a entender em que ponto estão e onde vale a pena colocar energia daqui para a frente.
+    alt: Oito folhas de exercício em um quadro, entre elas um mapa de empatia, esperanças e medos, e estágios de maestria
+  fields: [psyche, learning, research]
+  cover: career.jpg
+  url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+  kpi: 13
+  when: "2023"
+
+- en:
+    title: An escape room for 130 people
+    date: At IBM
+    text: Six challenges, one for each marketing team, and ninety minutes on the clock. One puzzle needed 3D glasses.
+    alt: "Collage of teams sorting cards, stacking giant building blocks and wearing 3D glasses to solve puzzles"
+  pt:
+    title: Um escape room para 130 pessoas
+    date: Na IBM
+    text: Seis desafios, um para cada equipe de marketing, e noventa minutos no relógio. Um dos enigmas só se resolvia com óculos 3D.
+    alt: Colagem de equipes separando cartas, empilhando blocos gigantes e usando óculos 3D para resolver enigmas
+  fields: [play, production]
+  cover: escape-room.jpg
+  wide: true
+  url: https://www.linkedin.com/pulse/making-escape-room-130-people-kevin-talarico-uykjf
+  kpi: 10
+  when: "2024"
+
+- en:
+    title: Web games that teach
+    date: At IBM
+    text: Captain Cloud, The Developers’ Journey, and a diversity timeline with hidden narration for people who use screen readers.
+    alt: "Captain Cloud: the title screen, a match-three battle against a robot, and visitors playing it on a large touch screen"
+  pt:
+    title: Jogos web que ensinam
+    date: Na IBM
+    text: Captain Cloud, The Developers’ Journey e uma linha do tempo da diversidade com uma narração escondida, feita para quem usa leitor de tela.
+    alt: "Captain Cloud: a tela de título, uma batalha de combinar três contra um robô e visitantes jogando em uma grande tela sensível ao toque"
+  fields: [play, learning]
+  cover: captain-cloud.jpg
+  wide: large
+  focus: top
+  url: https://www.behance.net/gallery/245719047/Web-Based-Games
+  kpi: 15
+  when: "2018"
+
+- en:
+    title: New Eden Project
+    date: "2018"
+    text: A crowdfunded card game about designing the city of the future. Shape, color and icons work together so more people can play.
+    alt: The New Eden Project box, a futuristic city full of trees, beside its cards
+  pt:
+    title: New Eden Project
+    date: "2018"
+    text: Um jogo de cartas sobre projetar a cidade do futuro, lançado por financiamento coletivo. Forma, cor e ícones se complementam para que mais gente possa jogar.
+    alt: A caixa do New Eden Project, uma cidade futurista cheia de árvores, ao lado de suas cartas
+  fields: [play, production]
+  cover: new-eden.jpg
+  url: https://www.behance.net/gallery/245569503/New-Eden-Project
+  kpi: 7
+  when: "2018"
+
+- en:
+    title: Hello, My Name Is Poly
+    date: Book
+    text: Olá, Eu Me Chamo Poly is a philosophical first step into relational ethics and non-monogamy.
+    alt: "Cover of Olá, Eu Me Chamo Poly: a pink crowd under a sky of hearts"
+  pt:
+    title: Olá, Eu Me Chamo Poly
+    date: Livro
+    text: Uma porta de entrada filosófica para a ética relacional e a não monogamia.
+    alt: "Capa de Olá, Eu Me Chamo Poly: uma multidão cor-de-rosa sob um céu de corações"
+  fields: [writing, psyche]
+  cover: book-poly.jpg
+  fit: book
+  ground: deep
+  kpi: 8
+  when: "2021"
+
+- en:
+    title: Potato Cat
+    date: 2015 to 2020
+    text: Ten tabletop games from a studio I co-founded, four of them crowdfunded. Café Express won a Game of the Year award.
+    alt: Boxes and cards from Potato Cat games, with Café Express and Sereias in front
+  pt:
+    title: Potato Cat
+    date: 2015 a 2020
+    text: Dez jogos de mesa do estúdio que ajudei a fundar, quatro deles lançados por financiamento coletivo. Café Express levou um prêmio de Jogo do Ano.
+    alt: Caixas e cartas dos jogos da Potato Cat, com Café Express e Sereias na frente
+  fields: [play, production]
+  wide: true
+  cover: potato-cat.jpg
+  url: https://www.behance.net/gallery/245621497/Other-Tabletop-Games
+  kpi: 3
+  when: "2020"
+
+- en:
+    title: Four shared books
+    date: Anthologies, 2016 to 2020
+    text: "Short fiction in Sabbath, Bloody Sabbath; Inside of Us; Phantasia; and Café Express: Stories of the Wild West."
+    alt: Covers of the four anthologies side by side
+  pt:
+    title: Quatro livros a várias mãos
+    date: Antologias, 2016 a 2020
+    text: "Contos em Sabbath, Bloody Sabbath; Por Dentro de Nós; Phantasia; e Café Express: Histórias do Velho Oeste."
+    alt: Capas das quatro antologias, lado a lado
+  fields: [writing]
+  wide: true
+  cover: anthologies.jpg
+  kpi: 14
+  when: "2020"
 
 - en:
     title: Mesclaverso
@@ -246,17 +263,38 @@
   cover: mesclaverso.jpg
   wide: large
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+  kpi: 5
+  when: "2024"
 
 - en:
-    title: Design your own career
-    date: At IBM
-    text: Self-assessment exercises that help people understand where they are and where to put their effort next.
-    alt: "Eight worksheets on one board, among them an empathy map, hopes and fears, and stages of mastery"
+    title: "VOID: an essay on existence"
+    date: Book
+    text: Speculative science fiction that meets existential crisis by inventing whole universes.
+    alt: "Cover of VOID: a ball of blue yarn floating in space"
   pt:
-    title: Desenhe sua própria carreira
-    date: Na IBM
-    text: Exercícios de autoavaliação que ajudam as pessoas a entender em que ponto estão e onde vale a pena colocar energia daqui para a frente.
-    alt: Oito folhas de exercício em um quadro, entre elas um mapa de empatia, esperanças e medos, e estágios de maestria
-  fields: [psyche, learning, research]
-  cover: career.jpg
+    title: "VOID: um ensaio sobre a existência"
+    date: Livro
+    text: Ficção científica especulativa que encara a crise existencial inventando universos inteiros.
+    alt: "Capa de VOID: um novelo de lã azul flutuando no espaço"
+  fields: [writing, psyche]
+  cover: book-void.jpg
+  fit: book
+  ground: sky
+  kpi: 16
+  when: "2022"
+
+- en:
+    title: A museum instead of slides
+    date: At IBM, 2024
+    text: Teams hung their real projects in a 3D gallery and walked everyone through it, so the all-hands stopped being a slideshow.
+    alt: A dark virtual gallery with a framed picture of a green, futuristic city
+  pt:
+    title: Um museu em vez de slides
+    date: Na IBM, 2024
+    text: As equipes penduraram seus projetos reais em uma galeria 3D e levaram todo mundo para um passeio. Assim, a reunião geral deixou de ser mais uma apresentação de slides.
+    alt: Uma galeria virtual escura com o quadro de uma cidade verde e futurista
+  fields: [culture, production]
+  cover: ibm-gallery.jpg
   url: https://www.behance.net/gallery/245910611/Gamification-Case-Studies
+  kpi: 17
+  when: "2024"

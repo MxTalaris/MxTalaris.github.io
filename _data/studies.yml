@@ -1,46 +1,53 @@
 # Studies and certificates, in order. fields: keys from fields.yml.
-# en / pt: the words, once per language (see README.md)
+# en / pt: the words, once per language (see README.md).
+# `about` is what opens when someone clicks the item.
+# badge: true puts the "Badge" flag on it.
 
-- en: {title: B.Ed. in Pedagogy, place: "Unica University, 2024 to 2025"}
-  pt: {title: Pedagogia (licenciatura), place: "Unica, 2024 a 2025"}
+- en: {title: B.Ed. in Pedagogy, place: "Unica University, 2024 to 2025", about: "A teaching degree for professionals who already hold one in another area, part of Brazil’s program to form new teachers."}
+  pt: {title: Licenciatura em Pedagogia, place: "Unica, 2024 a 2025", about: "Formação para quem já tem outra graduação, parte do programa brasileiro de formação de novos professores."}
   fields: [learning]
 
-- en: {title: A.S. in Game Development, place: "FATEC SCS, 2015 to 2019"}
-  pt: {title: Tecnologia em Jogos Digitais, place: "FATEC SCS, 2015 a 2019"}
+- en: {title: A.S. in Game Development, place: "FATEC SCS, 2014 to 2018", about: "Three and a half years of game development. To graduate, I also had to build an actual game."}
+  pt: {title: Tecnologia em Jogos Digitais, place: "FATEC SCS, 2014 a 2018", about: "Três anos e meio de desenvolvimento de jogos. Para me formar, também precisei criar um jogo de verdade."}
   fields: [play, production]
 
-- en: {title: Introduction to Psychoanalysis, place: "Casa do Saber, 2025"}
-  pt: {title: Introdução à Psicanálise, place: "Casa do Saber, 2025"}
+- en: {title: Introduction to Psychoanalysis, place: "Casa do Saber, 2026", about: "An extension course on the major schools of psychoanalysis: Freud, Lacan, Frantz Fanon, Melanie Klein, Wilfred Bion, Sándor Ferenczi and Donald Winnicott."}
+  pt: {title: Introdução à Psicanálise, place: "Casa do Saber, 2026", about: "Curso de extensão sobre as principais escolas da psicanálise: Freud, Lacan, Frantz Fanon, Melanie Klein, Wilfred Bion, Sándor Ferenczi e Donald Winnicott."}
   fields: [psyche]
 
-- en: {title: Gamification, place: "University of Pennsylvania, 2020"}
-  pt: {title: Gamificação, place: "Universidade da Pensilvânia, 2020"}
+- en: {title: Gamification, place: "University of Pennsylvania, 2020", about: "Kevin Werbach’s course: how game designers think, what games are made of, the psychology of motivation, a six-step design process, and the risks of gamifying things."}
+  pt: {title: Gamificação, place: "Universidade da Pensilvânia, 2020", about: "O curso de Kevin Werbach: como pensa quem cria jogos, do que os jogos são feitos, a psicologia da motivação, um processo de design em seis etapas e os riscos de gamificar."}
   fields: [play, learning]
 
-- en: {title: Gamification Open Mind, place: "PUC SP, 2019"}
-  pt: {title: Gamification Open Mind, place: "PUC-SP, 2019"}
+- en: {title: Gamification Open Mind, place: "PUC SP, 2019", about: "An extension course for professionals who already knew about game design, or design in general. It introduces some of the most famous gamification methods, with a focus on the Octalysis framework."}
+  pt: {title: Gamification Open Mind, place: "PUC-SP, 2019", about: "Curso de extensão para profissionais que já conheciam game design, ou design em geral. Apresenta alguns dos métodos de gamificação mais famosos, com foco no framework Octalysis."}
   fields: [play]
 
-- en: {title: Complete Manager Course, place: "Section AI, 2022"}
-  pt: {title: Curso Completo de Gestão, place: "Section AI, 2022"}
+- en: {title: Complete Manager Course, place: "Section AI, 2022", about: "Michael Bungay Stanier’s course on leading people one to one: building trust, setting goals worth chasing, and staying curious the way a coach does."}
+  pt: {title: Curso Completo de Gestão, place: "Section AI, 2022", about: "O curso de Michael Bungay Stanier sobre liderar pessoas no um a um: construir confiança, definir metas que valem a pena e manter a curiosidade de quem orienta."}
   fields: [production]
 
-- en: {title: Design Thinking Co-Creator, place: "IBM, level 3, 2021"}
-  pt: {title: Design Thinking Co-Creator, place: "IBM, nível 3, 2021"}
+- en: {title: Design Thinking Co-Creator, place: "IBM, level 3, 2018", about: "For active contributors to Enterprise Design Thinking projects, who help teams collaborate, turn user needs into real outcomes, and step up to lead."}
+  pt: {title: Design Thinking Co-Creator, place: "IBM, nível 3, 2018", about: "Para quem contribui ativamente em projetos de Enterprise Design Thinking: ajuda a equipe a colaborar, transforma necessidades de usuários em resultados reais e assume a liderança quando preciso."}
   fields: [research, production]
+  badge: true
 
-- en: {title: Agile Advocate, place: "IBM, level 2, 2021"}
-  pt: {title: Agile Advocate, place: "IBM, nível 2, 2021"}
+- en: {title: Agile Advocate, place: "IBM, level 2, 2017", about: "For people who practice Agile every day: stand-ups, retrospectives, a visible wall of work, and knowing how each role brings value to the customer."}
+  pt: {title: Agile Advocate, place: "IBM, nível 2, 2017", about: "Para quem pratica Agile no dia a dia: reuniões diárias, retrospectivas, quadro de trabalho visível e clareza de como cada papel gera valor para o cliente."}
   fields: [production]
+  badge: true
 
-- en: {title: Recognized Speaker and Teacher, place: "IBM, 2019"}
-  pt: {title: Reconhecimento como Palestrante e Docente, place: "IBM, 2019"}
+- en: {title: Recognized Speaker and Teacher, place: "IBM, 2018 and 2019", about: "Two IBM badges, for speaking and for teaching. They go to specialists who pass on what they know in a way people can put to use."}
+  pt: {title: Reconhecimento como Palestrante e Docente, place: "IBM, 2018 e 2019", about: "Dois badges da IBM, por palestras e por ensino. São para especialistas que transmitem o que sabem de um jeito que as pessoas conseguem aplicar."}
   fields: [learning]
+  badge: true
 
-- en: {title: Mental Health Ally, place: "IBM, 2021"}
-  pt: {title: Apoio à Saúde Mental, place: "IBM, 2021"}
+- en: {title: Mental Health Ally, place: "IBM, 2021", about: "Training to care for mental health at work: listen with empathy when a colleague reaches out, and point them to professional help without trying to replace it."}
+  pt: {title: Apoio à Saúde Mental, place: "IBM, 2021", about: "Preparo para cuidar da saúde mental no trabalho: acolher com empatia quando um colega procura ajuda e indicar apoio profissional, sem tentar substituí-lo."}
   fields: [psyche]
+  badge: true
 
-- en: {title: Accessibility Advocate, place: "IBM, 2018"}
-  pt: {title: Promoção da Acessibilidade, place: "IBM, 2018"}
+- en: {title: Accessibility Advocate, place: "IBM, 2018", about: "The basics of accessibility, and how to spot the most common barriers."}
+  pt: {title: Promoção da Acessibilidade, place: "IBM, 2018", about: "Os fundamentos da acessibilidade e como identificar as barreiras mais comuns."}
   fields: [research]
+  badge: true

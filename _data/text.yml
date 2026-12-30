@@ -95,6 +95,21 @@ joiner:
   en: and
   pt: e
 
+# ---- Order of the projects ----
+
+order:
+  en: "Ordered by:"
+  pt: "Ordenados por:"
+order_cool:
+  en: coolest
+  pt: mais legais
+order_recent:
+  en: most recent
+  pt: mais recentes
+order_kpi:
+  en: better KPIs
+  pt: melhores KPIs
+
 # ---- About ----
 
 belief:
@@ -115,6 +130,9 @@ creed:
 studies:
   en: Studies and certificates
   pt: Formação e certificados
+badge:
+  en: Badge
+  pt: Badge
 
 # ---- Path ----
 
@@ -151,7 +169,7 @@ contact:
   en: Let’s grow something
   pt: Vamos cultivar novas ideias
 contact_lead:
-  en: A game, an exhibition, a book, a system that needs people to care about it.
+  en: A game, an exhibition, a book, a system that needs people who care about it.
   pt: Um jogo, uma exposição, um livro ou um sistema que precisa de pessoas que se importem de verdade.
 write:
   en: Write to me

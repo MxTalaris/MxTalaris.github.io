@@ -70,6 +70,13 @@
 		if (chip) row.scrollLeft = chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2;
 	}
 
+	function grow() {
+		if (calm.matches) return;
+		grid.classList.remove('grow');
+		void grid.offsetWidth;
+		grid.classList.add('grow');
+	}
+
 	/* The page gets shorter above the reader, so bring back the section they were in. */
 	function choose(field, from) {
 		var section = null, inBar = !!(from && bar.contains(from));
@@ -83,11 +90,7 @@
 			/* A longer heading must not push the button away from the finger. */
 			window.scrollBy({ top: from.getBoundingClientRect().top - spot, behavior: 'instant' });
 		}
-		if (!calm.matches) {
-			grid.classList.remove('grow');
-			void grid.offsetWidth;
-			grid.classList.add('grow');
-		}
+		grow();
 		if (section && (inBar || inFields)) {
 			section.scrollIntoView({ behavior: 'auto', block: 'start' });
 			if (inFields) section.querySelector('h2').focus({ preventScroll: true });
@@ -104,6 +107,32 @@
 		if (!pick && !cell) return;
 		var field = pick ? pick.getAttribute('data-pick') : cell.getAttribute('data-cell') || order[+cell.getAttribute('data-f')];
 		choose(field === current ? '' : field, pick);
+	});
+
+	/* ---- Order of the projects: the page is written in the coolest one ---- */
+
+	var sorter = document.getElementById('order');
+	var coolest = $$('.card', grid);
+	var orders = {
+		cool: function () { return 0; },
+		recent: function (a, b) {
+			var x = a.getAttribute('data-when'), y = b.getAttribute('data-when');
+			return x === y ? 0 : x < y ? 1 : -1; /* no date sorts last */
+		},
+		kpi: function (a, b) { return a.getAttribute('data-kpi') - b.getAttribute('data-kpi'); }
+	};
+
+	function sortBy(key) {
+		sorter.value = key;
+		coolest.slice().sort(orders[key]).forEach(function (card) { grid.appendChild(card); });
+	}
+
+	sorter.addEventListener('change', function () {
+		sortBy(sorter.value);
+		grow();
+		var url = new URL(window.location.href);
+		if (sorter.value === 'cool') url.searchParams.delete('order'); else url.searchParams.set('order', sorter.value);
+		window.history.replaceState(null, '', url);
 	});
 
 	document.getElementById('more').addEventListener('click', function () {
@@ -162,6 +191,15 @@
 		var today = Math.floor((Date.now() - 3 * 36e5) / 864e5);
 		var days = today - Date.parse(el.getAttribute('data-since') + 'T00:00:00Z') / 864e5;
 		if (days > 0) el.textContent = +el.textContent + days;
+	});
+
+	/* ---- Studies: one open at a time, also where <details name> is not known yet ---- */
+
+	var studies = $$('.studies details');
+	studies.forEach(function (d) {
+		d.addEventListener('toggle', function () {
+			if (d.open) studies.forEach(function (other) { if (other !== d) other.open = false; });
+		});
 	});
 
 	/* ---- CV window ---- */
@@ -261,6 +299,8 @@
 	var map = document.querySelector('.map');
 	map.scrollLeft = map.scrollWidth; /* on a phone, start at today */
 
-	var asked = new URLSearchParams(window.location.search).get('field');
+	var query = new URLSearchParams(window.location.search);
+	var asked = query.get('field'), sorted = query.get('order');
+	if (orders.hasOwnProperty(sorted)) sortBy(sorted); else sorter.value = 'cool'; /* browsers restore the last choice on reload */
 	if (asked && order.indexOf(asked) > -1) apply(asked);
 })();
